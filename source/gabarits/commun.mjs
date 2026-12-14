@@ -53,7 +53,7 @@ function entete(c) {
   return html`<header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="${c.url('accueil')}" aria-label="${c.site.nom}" data-libelle="${c.libelle('accueil')}"${c.page.cle === 'accueil' ? brut(' aria-current="page"') : ''}>
-      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="40"><span>${c.site.nom}</span>
+      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="44"><span>${c.site.nom}</span>
     </a>
     <nav data-nav aria-label="${c.s('commun.navigation')}">
       <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
@@ -94,7 +94,7 @@ function pied(c) {
   return html`<footer class="pied fond-chocolat" id="pied">
   <div class="conteneur pied-grille">
     <div class="pied-marque">
-      <img src="/assets/images/logo-creme.webp" alt="${c.site.nom}" width="160" height="149" loading="lazy">
+      <img src="/assets/images/logo-creme.webp" alt="${c.site.nom}" width="160" height="164" loading="lazy">
       <p>${c.t('commun.pied')}</p>
     </div>
     <div>
@@ -132,7 +132,7 @@ function voile(c) {
   const vagues = forme === 'vague'
     ? html`<svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg>`
     : '';
-  return html`<div data-voile data-forme="${forme}" aria-hidden="true">${vagues}<div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="72"></span><span data-voile-libelle>${c.libelle(c.page.cle)}</span></div></div>`;
+  return html`<div data-voile data-forme="${forme}" aria-hidden="true">${vagues}<div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="79"></span><span data-voile-libelle>${c.libelle(c.page.cle)}</span></div></div>`;
 }
 
 export function page(c, contenu) {
@@ -142,7 +142,7 @@ ${tete(c)}
 <body id="haut">
 ${voile(c)}
 <div class="ouverture-panneau" data-ouverture aria-hidden="true">
-  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="298" data-ouverture-objet>
+  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="327" data-ouverture-objet>
   <span class="ouverture-grains" aria-hidden="true"><i></i><i></i><i></i></span>
   <p class="ouverture-nom">${c.site.nom}</p>
   <span class="ouverture-trait"></span>

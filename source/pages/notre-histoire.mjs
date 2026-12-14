@@ -15,9 +15,10 @@ export default (c) => html`
     </div>
   </div>
   <figure class="hi-trajet" data-visuel data-iris-centre>
-    <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="hi-carte" data-fx="trace" data-effet="trace-canada">
+    <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="hi-carte" data-trajet>
       <title id="hi-carte">${c.t('hi.carte')}</title>
-      <path data-fx-trait class="hi-arc" d="M120 170 C 360 20 840 20 1080 150"/>
+      <path class="hi-arc" data-trajet-arc d="M120 170 C 360 20 840 20 1080 150"/>
+      <g class="hi-voyageur" data-trajet-voyageur data-effet="trace-canada"><circle r="16" class="hi-voyageur-halo"/><image href="/assets/images/flocon-1.png" x="-20" y="-20" width="40" height="40"/></g>
       <circle class="hi-point" cx="120" cy="170" r="12"/><circle class="hi-point hi-point--arrivee" cx="1080" cy="150" r="14"/>
       <text class="hi-lieu" x="120" y="212" text-anchor="middle">${c.t('hi.canada')}</text>
       <text class="hi-lieu" x="1080" y="200" text-anchor="middle">${c.t('hi.auvergne')}</text>

@@ -11,8 +11,9 @@ export default (c) => html`
     <p class="introuvable-actions">${c.lien('accueil', { classe: 'bouton bouton--dore', texte: c.t('introuvable.retour'), attrs: 'data-action-principale' })} ${c.lien('nos-popcorns', { classe: 'bouton bouton--contour-clair', texte: c.t('introuvable.parfums') })}</p>
   </div>
   <button type="button" class="grain-404" data-grain-404 data-effet="grain-404" data-visuel data-iris-centre aria-label="${c.s('introuvable.grain')}">
-    <svg viewBox="0 0 100 125" aria-hidden="true"><defs><radialGradient id="g404" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#ffe08a"/><stop offset=".55" stop-color="#e7a020"/><stop offset="1" stop-color="#9b590c"/></radialGradient></defs>
-      <path d="M50 122 C10 97 2 37 22 12 C38 -2 62 -2 78 12 C98 37 90 97 50 122 Z" fill="url(#g404)"/><ellipse cx="50" cy="107" rx="13" ry="11" fill="rgba(250,236,200,.75)"/></svg>
+    <svg viewBox="0 0 100 120" aria-hidden="true"><defs><linearGradient id="g404" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd45e"/><stop offset=".55" stop-color="#eaa21f"/><stop offset="1" stop-color="#a8600f"/></linearGradient><clipPath id="c404"><path d="M50 116 C20 103 4 60 10 26 C16 2 84 2 90 26 C96 60 80 103 50 116 Z"/></clipPath></defs>
+      <path d="M50 116 C20 103 4 60 10 26 C16 2 84 2 90 26 C96 60 80 103 50 116 Z" fill="url(#g404)" stroke="rgba(120,70,10,.45)" stroke-width="2"/>
+      <g clip-path="url(#c404)"><ellipse cx="50" cy="108" rx="20" ry="24" fill="rgba(255,240,205,.82)"/><ellipse cx="36" cy="29" rx="16" ry="11" transform="rotate(-28 36 29)" fill="rgba(255,255,240,.55)"/></g></svg>
   </button>
 </section>
 `;

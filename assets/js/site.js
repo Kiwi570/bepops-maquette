@@ -1,9 +1,9 @@
 /* Effets propres à Be POP's. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, versObjet } from './socle/index.js?v=1';
-import { initPop } from './pop.js?v=1';
-import { initEffets } from './effets-site.js?v=1';
-import { initSelection } from './selection.js?v=1';
+import { demarrer, versObjet } from './socle/index.js?v=2';
+import { initPop } from './pop.js?v=2';
+import { initEffets } from './effets-site.js?v=2';
+import { initSelection } from './selection.js?v=2';
 
 const gsap = window.gsap;
 const html = document.documentElement;

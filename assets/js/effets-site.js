@@ -1,6 +1,6 @@
 /* Petites animations propres à Be POP's, section par section (chacune marquée data-effet dans les pages).
    Déclencheurs « une seule fois » posés sur la section (jamais sur l'élément animé), avec un drapeau. */
-import { rafraichir } from './socle/index.js?v=1';
+import { rafraichir, boucle } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 
@@ -84,6 +84,16 @@ function contact() {
   }, 0));
 }
 
+/* Notre histoire : un flocon de popcorn fait le voyage du Canada à l'Auvergne, en boucle, le long du trait. */
+function trajet() {
+  const svg = document.querySelector('[data-trajet]'); if (!svg) return;
+  const arc = svg.querySelector('[data-trajet-arc]'), v = svg.querySelector('[data-trajet-voyageur]');
+  const L = arc.getTotalLength();
+  const placer = (k) => { const p = arc.getPointAtLength(L * k); v.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${(k * 540).toFixed(0)})`); };
+  placer(0);
+  boucle(svg, (dt, t) => { const k = (t % 4.5) / 4.5; placer(k < .85 ? k / .85 : 1); });
+}
+
 export function initEffets() {
   filtres();
   aLEntree('[data-cartes-pop]', 'poppe');
@@ -97,4 +107,5 @@ export function initEffets() {
   aLEntree('[data-fil]', 'relie');
   aLEntree('[data-coches]', 'cochees');
   contact();
+  trajet();
 }

@@ -41,7 +41,7 @@ h3 { font-size: clamp(1.3rem, 1.1rem + .8vw, 1.8rem); letter-spacing: -.015em; }
 /* En-tête */
 [data-entete] { background: var(--creme); color: var(--chocolat); }
 .entete-logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--police-titres); font-weight: 800; font-size: 1.35rem; text-decoration: none; letter-spacing: -.02em; }
-.entete-logo img { width: 50px; height: 40px; object-fit: contain; }
+.entete-logo img { width: 50px; height: 44px; object-fit: contain; }
 [data-nav] a { font-weight: 700; }
 [data-nav] a[aria-current] { color: var(--caramel); }
 [data-menu] { color: var(--creme); }
@@ -361,9 +361,9 @@ html:not(.js) .fiche-ajouter, html:not(.js) .fiche-tailles { display: none; }
 .formule-dessin { background: #fff9ee; border-radius: var(--rayon); padding: 14px; }
 .dessin { width: 100%; height: auto; overflow: visible; }
 .d-bois { fill: #8a5a34; } .d-verre { fill: #fff; stroke: #c8b49a; stroke-width: 3; } .d-couvercle { fill: var(--chocolat); }
-.d-plein { fill: #f4d58a; transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(1); transition: transform 1.2s var(--courbe) var(--d, 0s); }
+.d-plein { fill: url(#motif-pop); transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(1); transition: transform 1.2s var(--courbe) var(--d, 0s); }
 html.js:not(.secours):not([data-arrivee="retour"]) [data-dessins]:not(.pleins) .d-plein { transform: scaleY(.06); }
-.d-kraft { fill: #d9b98e; } .d-bande { fill: var(--chocolat); } .d-fenetre { fill: #f4d58a; stroke: #b98a3a; stroke-width: 2; } .d-etiquette { fill: #fff3dc; stroke: var(--caramel); stroke-width: 2; }
+.d-kraft { fill: #d9b98e; } .d-bande { fill: var(--chocolat); } .d-fenetre { fill: url(#motif-pop); stroke: #b98a3a; stroke-width: 2; } .d-etiquette { fill: #fff3dc; stroke: var(--caramel); stroke-width: 2; }
 .d-flocon { fill: #fbeccd; stroke: #d6b37c; stroke-width: 2; }
 .d-saute { transform-box: fill-box; transform-origin: 50% 100%; }
 [data-dessins].pleins .d-saute { animation: saute .7s cubic-bezier(.34, 1.8, .5, 1) var(--d, 0s) both; }
@@ -386,7 +386,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) [data-fil]:not(.relie) .etape
 .etiquette-scene { border-radius: calc(var(--rayon) + 6px); padding: 28px; display: grid; justify-items: center; gap: 14px; margin-top: 20px; }
 .etiquette-sachet { width: 150px; height: 190px; background: #d9b98e; clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%); position: relative; display: grid; place-items: center; }
 .etiquette-sachet::before { content: ''; position: absolute; inset: 34% 0 38%; background: var(--chocolat); }
-.etiquette-fenetre { position: relative; width: 56px; height: 64px; background: #f4d58a; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.etiquette-fenetre { position: relative; width: 56px; height: 64px; background: radial-gradient(circle at 30% 30%, #fff4dc 0 5px, transparent 6px) 0 0 / 16px 14px, radial-gradient(circle at 70% 70%, #fff4dc 0 4px, transparent 5px) 0 0 / 16px 14px, #f2c867; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
 .etiquette { margin: -40px 0 0 90px; padding: 10px 16px; background: var(--creme); color: var(--chocolat); border-radius: 8px; font-family: var(--police-titres); font-weight: 800; font-size: 1.15rem; transform: rotate(-4deg); box-shadow: 0 8px 18px rgba(0, 0, 0, .3); min-width: 9em; text-align: center; transition: transform .25s; }
 .etiquette.tape { transform: rotate(-4deg) scale(1.06); }
 .etiquette-note { font-size: .9rem; margin: 0; text-align: center; }
@@ -570,3 +570,58 @@ html.js [data-entreprise].cache { display: none; }
 @keyframes balance { 0%, 100% { rotate: 0deg; } 50% { rotate: 3deg; } }
 /* Lignes des titres d'ouverture : en colonne flex, leurs marges ne se fusionnent pas (sinon le titre perd 27 px à l'arrivée). */
 [data-titre-ouverture] { display: flex; flex-direction: column; align-items: flex-start; }
+
+/* v2 : fin du moment, un lien vers les parfums en miroir du bouton « Encore ! » */
+.pop-suite { position: absolute; right: calc(50% + clamp(78px, 7vw, 108px)); top: 50%; margin-top: -22px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center; padding: 0 18px; border-radius: 999px; background: var(--dore); color: var(--chocolat); font-weight: 800; text-decoration: none; animation: coche-pop .5s var(--courbe); }
+.pop-suite[hidden] { display: none; }
+
+.motifs { position: absolute; width: 0; height: 0; overflow: hidden; }
+/* v2 : rail des parfums au doigt sur téléphone */
+.rail-consigne { display: none; }
+@media (max-width: 760px) {
+  .parfums-rail { margin-inline: calc(var(--gouttiere) * -1); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gouttiere); overscroll-behavior-x: contain; scrollbar-width: none; }
+  .parfums-rail::-webkit-scrollbar { display: none; }
+  .parfums-grille { display: flex; gap: 12px; padding-inline: var(--gouttiere); width: max-content; }
+  .parfums-grille > li { flex: 0 0 min(62vw, 260px); scroll-snap-align: start; }
+  .carte-suite-lien { aspect-ratio: 4 / 5; min-height: 0; }
+  .rail-consigne { display: block; margin: 12px 0 0; font-weight: 700; font-size: .95rem; color: var(--texte-doux); }
+}
+@media (hover: hover) and (pointer: fine) { .rail-consigne { display: none !important; } }
+/* v2 : grand appel, dégradé chocolat sous le texte, sans boîtes */
+.appel::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #1E1410 0%, #1E1410 34%, rgba(30, 20, 16, .82) 52%, rgba(30, 20, 16, 0) 78%); pointer-events: none; }
+.appel-boite h2, .appel-boite p { background: none; padding: 0; }
+.appel-boite h2 { display: block; line-height: 1; font-size: clamp(2.6rem, 1.4rem + 4.6vw, 5.6rem); max-width: 11em; }
+.appel-boite h2 + p { display: block; padding: 0; max-width: 30em; }
+.appel-actions .bouton--contour-clair { background: transparent; }
+.appel-mail { display: block; padding: 0; }
+@media (max-width: 760px) {
+  .appel { align-items: end; min-height: 0; padding-top: 52svh; }
+  .appel::before { background: linear-gradient(180deg, rgba(30, 20, 16, 0) 0%, rgba(30, 20, 16, .7) 30%, #1E1410 52%, #1E1410 100%); }
+  .appel-fond { bottom: auto; height: 62svh; }
+}
+/* v2 : popcorn lancé, retombé un peu partout sur la table */
+.confettis img:nth-child(1) { --y: -10px; --r: 24deg; left: 6%; width: clamp(40px, 4vw, 60px); }
+.confettis img:nth-child(2) { --y: -62px; --r: -38deg; left: 22%; }
+.confettis img:nth-child(3) { --y: 4px; --r: 70deg; left: 37%; width: clamp(34px, 3.4vw, 50px); }
+.confettis img:nth-child(4) { --y: -34px; --r: 12deg; left: 52%; }
+.confettis img:nth-child(5) { --y: -96px; --r: -64deg; left: 66%; width: clamp(30px, 3vw, 44px); }
+.confettis img:nth-child(6) { --y: -18px; --r: 40deg; left: 78%; }
+.confettis img:nth-child(7) { --y: 6px; --r: -12deg; left: 88%; width: clamp(36px, 3.6vw, 54px); }
+/* v2 : cercle des pros */
+.cercle-interieur { fill: none; stroke: color-mix(in srgb, var(--caramel) 30%, transparent); stroke-width: 2; stroke-dasharray: 4 8; }
+.cercle-onde { fill: none !important; stroke: var(--caramel); stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: onde 2.4s ease-out infinite; }
+@media (max-width: 760px) { .carte-ville, .carte-ville-nom { display: none; } }
+@media (max-width: 760px) {
+  .pop-suite { right: calc(50% + 60px); padding: 0 12px; }
+  .pop-rejouer { left: calc(50% + 60px); padding: 0 12px; }
+}
+@media (max-width: 760px) {
+  .appel { display: block; padding: 0 0 56px; }
+  .appel::before { display: none; }
+  .appel-fond { position: relative; inset: auto; height: 42svh; z-index: 0; }
+  .appel-boite { padding-top: 28px; }
+}
+.fiche-media img { transition: transform .5s var(--courbe); }
+.fiche:hover .fiche-media img { transform: scale(1.06); }
+.hi-arc { stroke-dashoffset: 0; }
+.hi-voyageur-halo { fill: rgba(242, 179, 61, .25); }

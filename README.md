@@ -1,4 +1,4 @@
-# Be POP's · maquette v1
+# Be POP's · maquette v2
 
 Maquette du futur site de Be POP's, popcorn gourmet artisanal à Pont-du-Château (63430).
 Adresse de la maquette : https://bepops-maquette.vercel.app

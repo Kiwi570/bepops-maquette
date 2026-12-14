@@ -35,6 +35,7 @@ export default (c) => html`
 <section class="formules fond-kraft" id="formules" aria-labelledby="formules-titre">
   <div class="conteneur">
     <h2 id="formules-titre" data-anime="lignes">${c.t('ev.formules.titre')}</h2>
+    <svg width="0" height="0" class="motifs" aria-hidden="true" focusable="false"><defs><pattern id="motif-pop" width="26" height="22" patternUnits="userSpaceOnUse"><rect width="26" height="22" fill="#f2c867"/><g fill="#fff4dc" stroke="#d6a95c" stroke-width="1.2"><circle cx="6" cy="6" r="4.5"/><circle cx="10" cy="9" r="4"/><circle cx="19" cy="15" r="4.6"/><circle cx="22" cy="11" r="3.4"/><circle cx="4" cy="18" r="3.6"/></g><circle cx="9" cy="5" r="1.4" fill="#c4781f"/><circle cx="20" cy="13" r="1.3" fill="#c4781f"/></pattern></defs></svg>
     <ul class="formules-grille" data-dessins>
       ${[['bar', bar], ['paquets', paquets], ['vrac', vrac]].map(([k, d]) => html`<li class="formule">
         <div class="formule-dessin" data-visuel data-effet="bocaux-qui-se-remplissent">${d}</div>

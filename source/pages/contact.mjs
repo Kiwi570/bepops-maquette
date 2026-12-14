@@ -15,7 +15,7 @@ export default (c) => html`
       <p class="ct-actions"><a class="bouton" href="#demande" data-action-principale data-sans-transition>${c.t('ct.action')}</a></p>
     </div>
     <div class="ct-carte fond-chocolat">
-      ${c.media({ nom: 'contact-sachet', alt: c.s('ct.alt'), ratio: '4 / 5', priorite: true, classe: 'ct-media', sizes: '(max-width: 760px) 40vw, 260px', attrs: 'data-iris-centre' })}
+      ${c.media({ nom: 'contact-sachet', alt: c.s('ct.alt'), ratio: '4 / 5', priorite: true, classe: 'ct-media', sizes: '(max-width: 760px) 40vw, 260px', attrs: 'data-iris-centre data-fx="parallaxe"' })}
       <dl class="ct-coord">
         <dt>${c.t('ct.tel')}</dt><dd><a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></dd>
         <dt>${c.t('ct.email')}</dt><dd><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></dd>

@@ -91,7 +91,8 @@
       "e2": "Sans matière grasse au soufflage",
       "e3": "Fait main, en petites quantités",
       "e4": "Maïs sans OGM, origine France",
-      "fini": "Le popcorn est prêt. Il ne manque que le parfum."
+      "fini": "Le popcorn est prêt. Il ne manque que le parfum.",
+      "suite": "Le parfum ↓"
     },
     "parfums": {
       "titre1": "Neuf parfums,",
@@ -102,7 +103,9 @@
       "tout": "Tout",
       "sucres": "Sucrés",
       "sales": "Salés",
-      "suite": "Ingrédients, allergènes et tailles"
+      "suite": "Ingrédients, allergènes et tailles",
+      "rail": "Les neuf parfums",
+      "glisser": "Faites glisser →"
     },
     "tailles": {
       "titre": "Du S au XL, le même croquant.",

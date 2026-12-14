@@ -3,6 +3,36 @@
   "aRegarder": [
     {
       "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "evenements.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "professionnels.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
       "controle": "section sans visuel",
       "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
       "etape": "mesures",
@@ -34,8 +64,8 @@
         "390×844 sansWebgl",
         "1024×768 sansJs",
         "844×390 sansWebgl",
-        "768×1024 sansWebgl",
         "1000×560 sansJs",
+        "768×1024 sansWebgl",
         "1280×720 sansJs",
         "1024×768 sansWebgl",
         "1366×768 sansJs",
@@ -85,8 +115,8 @@
         "390×844 sansWebgl",
         "1024×768 sansJs",
         "844×390 sansWebgl",
-        "768×1024 sansWebgl",
         "1000×560 sansJs",
+        "768×1024 sansWebgl",
         "1280×720 sansJs",
         "1024×768 sansWebgl",
         "1366×768 sansJs",
@@ -339,8 +369,8 @@
         "320×568 normal",
         "390×844 normal",
         "844×390 normal",
-        "768×1024 normal",
         "1024×768 normal",
+        "768×1024 normal",
         "1000×560 normal",
         "1280×720 normal",
         "1366×768 normal",
@@ -358,8 +388,8 @@
         "390×844 sansWebgl",
         "1024×768 sansJs",
         "844×390 sansWebgl",
-        "1000×560 sansJs",
         "768×1024 sansWebgl",
+        "1000×560 sansJs",
         "1280×720 sansJs",
         "1024×768 sansWebgl",
         "1366×768 sansJs",
@@ -390,8 +420,8 @@
         "320×568 normal",
         "390×844 normal",
         "844×390 normal",
-        "768×1024 normal",
         "1024×768 normal",
+        "768×1024 normal",
         "1000×560 normal",
         "1280×720 normal",
         "1366×768 normal",
@@ -409,8 +439,8 @@
         "390×844 sansWebgl",
         "1024×768 sansJs",
         "844×390 sansWebgl",
-        "1000×560 sansJs",
         "768×1024 sansWebgl",
+        "1000×560 sansJs",
         "1280×720 sansJs",
         "1024×768 sansWebgl",
         "1366×768 sansJs",
@@ -441,8 +471,8 @@
         "320×568 normal",
         "390×844 normal",
         "844×390 normal",
-        "768×1024 normal",
         "1024×768 normal",
+        "768×1024 normal",
         "1000×560 normal",
         "1280×720 normal",
         "1366×768 normal",
@@ -460,8 +490,8 @@
         "390×844 sansWebgl",
         "1024×768 sansJs",
         "844×390 sansWebgl",
-        "1000×560 sansJs",
         "768×1024 sansWebgl",
+        "1000×560 sansJs",
         "1280×720 sansJs",
         "1024×768 sansWebgl",
         "1366×768 sansJs",
@@ -477,21 +507,191 @@
         "1920×1080 sansWebgl",
         "2560×1440 sansWebgl"
       ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 62 ms (différence 54 %) (films/retour-arrière-1366.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "retour arrière",
+      "lieux": [
+        "1366×768 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 72 ms (différence 52 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/nos-popcorns",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 78 ms (différence 46 %) (films/retour-arrière-390.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "retour arrière",
+      "lieux": [
+        "390×844 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 72 ms (différence 44 %) (films/retour-avant-390.png)",
+      "etape": "films",
+      "page": "/nos-popcorns",
+      "taille": "390×844",
+      "mode": "retour avant",
+      "lieux": [
+        "390×844 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (11.5 %), voir comparaisons/rechargement-*.png",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (11.8 %), voir comparaisons/rechargement-nos-popcorns-*.png",
+      "etape": "parcours",
+      "page": "/nos-popcorns",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "envoi-pop : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.bouton.envoi-bouton",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
     }
   ],
-  "nonLances": [],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
   "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 6,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
     "mesures": 273,
-    "balayage": 6
+    "balayage": 6,
+    "films d’ouverture": 12,
+    "films de transition": 12,
+    "bords de l’écran": 7,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 7,
+    "liens et boutons": 7,
+    "liens profonds": 15,
+    "liens vers la page en cours": 6,
+    "changements de hauteur": 5,
+    "fluidité": 12,
+    "défilement selon l’appareil": 5,
+    "mouvement": 12,
+    "effets du plan": 6,
+    "souris immobile": 2,
+    "vitesse": 6,
+    "captures": 1
   },
   "infos": [
+    "Numéro de version des fichiers : ?v=2",
+    "Journal v2 : 1 étape(s) notée(s), 25 min de travail pour 60 min de budget, 0 min d’attente de l’utilisateur.",
     "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2733 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2726 ms depuis le premier octet",
+    "Ouverture /evenements (1366×768) : 2625 ms depuis le premier octet",
+    "Ouverture /nos-popcorns (1366×768) : 2615 ms depuis le premier octet",
+    "Ouverture /notre-histoire (1366×768) : 2700 ms depuis le premier octet",
+    "film de l'ouverture /notre-histoire 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /professionnels (1366×768) : 2617 ms depuis le premier octet",
+    "film de l'ouverture /professionnels 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture / (390×844) : 2705 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2740 ms depuis le premier octet",
+    "film de l'ouverture /contact 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /evenements (390×844) : 2617 ms depuis le premier octet",
+    "Ouverture /nos-popcorns (390×844) : 2623 ms depuis le premier octet",
+    "film de l'ouverture /nos-popcorns 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /notre-histoire (390×844) : 2738 ms depuis le premier octet",
+    "Ouverture /professionnels (390×844) : 2621 ms depuis le premier octet",
+    "bords de l’écran / 1366×768 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "bords de l’écran /evenements 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "bords de l’écran /nos-popcorns 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "bords de l’écran /professionnels 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 620 images d’intro, 34 de voile et 179 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /professionnels : aucun effet ScrollTrigger, rien à recalculer.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
     "Tient dans l'écran / : aucune section épinglée ou plein écran.",
     "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
     "Tient dans l'écran /evenements : aucune section épinglée ou plein écran.",
     "Tient dans l'écran /nos-popcorns : aucune section épinglée ou plein écran.",
     "Tient dans l'écran /notre-histoire : aucune section épinglée ou plein écran.",
-    "Tient dans l'écran /professionnels : aucune section épinglée ou plein écran."
+    "Tient dans l'écran /professionnels : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 329, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 112, tâche la plus longue 0 ms",
+    "Fluidité /evenements 1366×768 (molette) : 0 % d'images lentes sur 236, tâche la plus longue 0 ms",
+    "Fluidité /nos-popcorns 1366×768 (molette) : 0 % d'images lentes sur 184, tâche la plus longue 0 ms",
+    "Fluidité /notre-histoire 1366×768 (molette) : 0 % d'images lentes sur 176, tâche la plus longue 0 ms",
+    "Fluidité /professionnels 1366×768 (molette) : 0 % d'images lentes sur 223, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1443, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms",
+    "Fluidité /evenements 390×844 (doigt) : 0 % d'images lentes sur 1334, tâche la plus longue 0 ms",
+    "Fluidité /nos-popcorns 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /notre-histoire 390×844 (doigt) : 0 % d'images lentes sur 1338, tâche la plus longue 0 ms",
+    "Fluidité /professionnels 390×844 (doigt) : 0 % d'images lentes sur 1344, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 7 section(s) sur 7 bougent au défilement",
+    "mouvement /contact 1366×768 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /evenements 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /nos-popcorns 1366×768 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /notre-histoire 1366×768 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement /professionnels 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement / 390×844 : 7 section(s) sur 7 bougent au défilement",
+    "mouvement /contact 390×844 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /evenements 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /nos-popcorns 390×844 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /notre-histoire 390×844 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement /professionnels 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "Vitesse / : 0.31 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.18 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /evenements : 0.20 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /nos-popcorns : 0.25 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /notre-histoire : 0.24 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /professionnels : 0.21 s de calcul au chargement (téléphone ralenti)."
   ],
   "grille": []
 }

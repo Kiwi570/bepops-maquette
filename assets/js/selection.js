@@ -1,7 +1,7 @@
 /* Sélection de Nos popcorns : une seule source (localStorage, la même dans tous les onglets), donnée abîmée nettoyée,
    tiroir ouvert par un vrai bouton, envoi = lien vers le contact avec la demande déjà écrite. Rien n'est payé.
    Petite animation « vol-vers-selection » : la vignette du sachet vole jusqu'au bouton de la sélection. */
-import { suivre, lacher } from './socle/index.js?v=1';
+import { suivre, lacher } from './socle/index.js?v=2';
 
 const CLE = 'bepops-selection';
 const gsap = window.gsap;
@@ -26,11 +26,13 @@ export function initSelection() {
   const textes = { retirer: tiroir.dataset.retirer || 'Retirer', ajoute: tiroir.dataset.ajoute || 'ajouté à votre sélection' };
   const annonce = document.createElement('p'); annonce.className = 'visuellement-cache'; annonce.setAttribute('role', 'status'); document.body.append(annonce);
   let sel = lire();
-  bouton.hidden = false;
+  bouton.hidden = !sel.length;
 
   function afficher() {
     const n = sel.reduce((a, x) => a + x.qte, 0);
     compte.textContent = String(n);
+    if (n > 0) bouton.hidden = false;
+    else if (tiroir.hidden) bouton.hidden = true;
     liste.replaceChildren(...sel.map((x, i) => {
       const li = document.createElement('li');
       const nom = document.createElement('span'); nom.textContent = `${noms[x.id] || x.id} · ${x.taille}`;
@@ -73,6 +75,7 @@ export function initSelection() {
   });
 
   function voler(depuis) {
+    bouton.hidden = false;
     const img = depuis && depuis.querySelector('img');
     if (!img || !gsap) { bouton.classList.remove('rebond'); void bouton.offsetWidth; bouton.classList.add('rebond'); return; }
     const a = img.getBoundingClientRect(), b = bouton.getBoundingClientRect();

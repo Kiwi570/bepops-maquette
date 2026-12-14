@@ -19,8 +19,8 @@ export default (c) => html`
       <svg viewBox="0 0 400 400" aria-hidden="true" data-effet="rayon-qui-se-trace">
         <circle class="cercle-fond" cx="200" cy="200" r="190"/>
         <circle class="cercle-trait" cx="200" cy="200" r="178" pathLength="100"/>
-        <line class="cercle-rayon" x1="200" y1="200" x2="378" y2="200"/>
-        <circle class="cercle-centre" cx="200" cy="200" r="10"/>
+        <circle class="cercle-interieur" cx="200" cy="200" r="118"/>
+        <circle class="cercle-centre" cx="200" cy="292" r="9"/><circle class="cercle-onde" cx="200" cy="292" r="9"/>
       </svg>
       <figcaption><span class="pro-chiffre">30<small>km</small></span><span class="pro-legende">${c.t('pro.legende')}</span></figcaption>
     </figure>
@@ -52,6 +52,7 @@ export default (c) => html`
         ${['l1', 'l2', 'l3'].map((k) => html`<li>${c.t(`pro.livre.${k}`)}</li>`)}
       </ul>
     </div>
+    <svg width="0" height="0" class="motifs" aria-hidden="true" focusable="false"><defs><pattern id="motif-pop" width="26" height="22" patternUnits="userSpaceOnUse"><rect width="26" height="22" fill="#f2c867"/><g fill="#fff4dc" stroke="#d6a95c" stroke-width="1.2"><circle cx="6" cy="6" r="4.5"/><circle cx="10" cy="9" r="4"/><circle cx="19" cy="15" r="4.6"/><circle cx="22" cy="11" r="3.4"/><circle cx="4" cy="18" r="3.6"/></g><circle cx="9" cy="5" r="1.4" fill="#c4781f"/><circle cx="20" cy="13" r="1.3" fill="#c4781f"/></pattern></defs></svg>
     <div class="etagere" data-dessins data-visuel data-effet="comptoir-qui-se-remplit">${etagere}</div>
   </div>
 </section>

@@ -3,24 +3,32 @@
    bouffée (quelques grains). Quatre engagements s'allument à 25, 50, 75 et 100 % des grains éclatés.
    Démonstration : un grain éclate tout seul toutes les 2,2 s (cinq au plus), arrêtée définitivement au premier geste.
    Dessin en canvas 2D, sprites dessinés une fois, tas mis en cache ; boucle du socle (à l'écran seulement). */
-import { boucle } from './socle/index.js?v=1';
+import { boucle } from './socle/index.js?v=2';
 
 const alea = (a, b) => a + Math.random() * (b - a);
 const gauss = () => (Math.random() + Math.random() + Math.random() - 1.5) / 1.5;
 
 function spriteGrain(s, chaud) {
-  const c = document.createElement('canvas'); c.width = s; c.height = Math.round(s * 1.25);
+  /* Grain de maïs vu de face : large et arrondi en haut, pointe pâle en bas (le germe), reflet sur la couronne. */
+  const c = document.createElement('canvas'); c.width = s; c.height = Math.round(s * 1.2);
   const x = c.getContext('2d'), w = s, h = c.height;
-  x.beginPath();
-  x.moveTo(w * .5, h * .98);
-  x.bezierCurveTo(w * .1, h * .78, w * .02, h * .3, w * .22, h * .1);
-  x.bezierCurveTo(w * .38, -h * .02, w * .62, -h * .02, w * .78, h * .1);
-  x.bezierCurveTo(w * .98, h * .3, w * .9, h * .78, w * .5, h * .98);
-  const g = x.createRadialGradient(w * .36, h * .3, 1, w * .5, h * .5, w * .75);
-  if (chaud) { g.addColorStop(0, '#ffd27a'); g.addColorStop(.55, '#f0601c'); g.addColorStop(1, '#8c2208'); }
-  else { g.addColorStop(0, '#ffe08a'); g.addColorStop(.55, '#e7a020'); g.addColorStop(1, '#9b590c'); }
+  const forme = () => {
+    x.beginPath();
+    x.moveTo(w * .5, h * .97);
+    x.bezierCurveTo(w * .2, h * .86, w * .04, h * .5, w * .1, h * .22);
+    x.bezierCurveTo(w * .16, h * .02, w * .84, h * .02, w * .9, h * .22);
+    x.bezierCurveTo(w * .96, h * .5, w * .8, h * .86, w * .5, h * .97);
+  };
+  forme();
+  const g = x.createLinearGradient(0, 0, w, h);
+  if (chaud) { g.addColorStop(0, '#ffcf6a'); g.addColorStop(.5, '#ef6a1d'); g.addColorStop(1, '#93290a'); }
+  else { g.addColorStop(0, '#ffd45e'); g.addColorStop(.55, '#eaa21f'); g.addColorStop(1, '#a8600f'); }
   x.fillStyle = g; x.fill();
-  x.beginPath(); x.ellipse(w * .5, h * .86, w * .13, h * .09, 0, 0, Math.PI * 2); x.fillStyle = 'rgba(250,236,200,.75)'; x.fill();
+  x.save(); forme(); x.clip();
+  x.beginPath(); x.ellipse(w * .5, h * .9, w * .2, h * .2, 0, 0, Math.PI * 2); x.fillStyle = chaud ? 'rgba(255,220,170,.55)' : 'rgba(255,240,205,.82)'; x.fill();
+  x.beginPath(); x.ellipse(w * .36, h * .24, w * .16, h * .09, -.5, 0, Math.PI * 2); x.fillStyle = 'rgba(255,255,240,.55)'; x.fill();
+  x.restore();
+  x.lineWidth = Math.max(1, s / 22); x.strokeStyle = chaud ? 'rgba(110,30,5,.5)' : 'rgba(120,70,10,.45)'; forme(); x.stroke();
   return c;
 }
 
@@ -55,6 +63,7 @@ export function initPop() {
   const annonce = sec.querySelector('[data-pop-annonce]');
   const items = [...sec.querySelectorAll('[data-engagement]')];
   const finiEl = sec.querySelector('[data-pop-fini]');
+  const suite = sec.querySelector('[data-pop-suite]');
   const tas = document.createElement('canvas'), tctx = tas.getContext('2d');
 
   let W = 0, H = 0, dpr = 1, base = 0, cx = 0, ecart = 0, taille = 16, flo = 40, echelle = 1, plafond = 0;
@@ -74,8 +83,8 @@ export function initPop() {
     const b = btn.getBoundingClientRect();
     cx = b.width ? b.left - r.left + b.width / 2 : W * .72;
     ecart = telephone ? W * .4 : Math.min(W * .19, 300);
-    taille = telephone ? 13 : 17;
-    flo = telephone ? 40 : Math.min(64, 36 + W / 55);
+    taille = telephone ? 12 : 15;
+    flo = telephone ? 38 : Math.min(56, 34 + W / 60);
     echelle = Math.sqrt(Math.max(H, 500) / 900);
     plafond = H * (telephone ? .13 : .22);
     hauteurs = new Array(Math.ceil(W / COL) + 1).fill(0);
@@ -86,10 +95,10 @@ export function initPop() {
   }
 
   function placerGrains() {
-    total = W < 761 ? 34 : 84;
+    total = W < 761 ? 44 : 96;
     grains = []; volants = []; poses = []; eclats = []; eclates = 0; fini = false;
     hauteurs.fill(0); tctx.clearRect(0, 0, tas.width, tas.height);
-    const butte = taille * (W < 761 ? 3 : 4.6);
+    const butte = taille * (W < 761 ? 3.4 : 5.2);
     for (let i = 0; i < total; i++) {
       const u = Math.max(-1, Math.min(1, gauss()));
       const x = cx + u * ecart;
@@ -99,11 +108,12 @@ export function initPop() {
     grains.sort((a, b) => a.y - b.y);
     items.forEach((li) => li.classList.remove('allume'));
     if (rejouer) rejouer.hidden = true;
+    if (suite) suite.hidden = true;
     if (finiEl) finiEl.hidden = true;
   }
 
   /* Hauteur maximale du tas en dôme autour de la machine. */
-  function plafondA(x) { const u = (x - cx) / (ecart * 2.2); return plafond * Math.max(.18, 1 - u * u); }
+  function plafondA(x) { const u = (x - cx) / (ecart * (W < 761 ? 1.6 : 1.3)); return plafond * Math.max(.14, 1 - u * u); }
   function hauteurA(x) { const i = Math.max(0, Math.min(hauteurs.length - 1, Math.round(x / COL))); return hauteurs[i]; }
   function poser(f) {
     const i0 = Math.round(f.x / COL), rc = Math.ceil(f.s * .5 / COL);
@@ -136,6 +146,7 @@ export function initPop() {
     if (eclates >= total && !fini) {
       fini = true;
       if (rejouer) rejouer.hidden = false;
+      if (suite) suite.hidden = false;
       if (finiEl) finiEl.hidden = false;
       if (annonce && finiEl) annonce.textContent = finiEl.textContent;
     }
@@ -213,9 +224,16 @@ export function initPop() {
   function dessiner(t) {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, cv.width, cv.height);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    /* Lumière chaude posée sur le plan de travail, sous la machine (plus vive quand ça chauffe). */
+    const lg = ctx.createRadialGradient(cx, base, 0, cx, base, ecart * 1.7);
+    lg.addColorStop(0, `rgba(242,179,61,${.2 + chaleur * .22})`); lg.addColorStop(1, 'rgba(242,179,61,0)');
+    ctx.save(); ctx.translate(cx, base); ctx.scale(1, .26); ctx.translate(-cx, -base);
+    ctx.fillStyle = lg; ctx.beginPath(); ctx.arc(cx, base, ecart * 1.7, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(tas, 0, 0);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const kw = taille, kh = taille * 1.25;
+    const kw = taille, kh = taille * 1.2;
     /* Vapeur qui monte de la machine, toujours un peu (la boucle discrète du premier écran), plus forte quand ça chauffe. */
     for (const v of vapeurs) {
       const k = ((t * v.vitesse + v.phase) % 1);

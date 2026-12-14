@@ -2,7 +2,7 @@
   "nom": "Be POP's",
   "adresse": "https://bepops-maquette.vercel.app",
   "siteActuel": "www.bepops.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "nos-popcorns", "evenements", "professionnels", "notre-histoire", "contact"],
   "actionEntete": { "page": "contact", "ancre": "demande" },

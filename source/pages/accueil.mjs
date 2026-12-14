@@ -29,6 +29,7 @@ export default (c) => html`
     <p id="pop-aide" class="visuellement-cache">${c.t('accueil.pop.aide')}</p>
     <p class="visuellement-cache" data-pop-fini hidden>${c.t('accueil.pop.fini')}</p>
     <button type="button" class="pop-rejouer" data-pop-rejouer hidden>${c.t('accueil.pop.rejouer')}</button>
+    <a class="pop-suite" href="#parfums" data-pop-suite data-sans-transition hidden>${c.t('accueil.pop.suite')}</a>
   </div>
 </section>
 
@@ -45,9 +46,10 @@ export default (c) => html`
         </div>
       </div>
     </div>
+    <div class="parfums-rail" role="region" aria-label="${c.s('accueil.parfums.rail')}" tabindex="0">
     <ul class="parfums-grille" data-cartes-pop>
       ${c.donnees.parfums.map((p, i) => html`<li class="carte-parfum" data-famille="${p.famille}" style="--i:${i}">
-        <a href="${c.url('nos-popcorns', p.id)}" data-libelle="${c.libelle('nos-popcorns')}" class="carte-parfum-lien">
+        <a href="${c.url('nos-popcorns', p.id)}" data-libelle="${c.libelle('nos-popcorns')}" class="carte-parfum-lien" data-survol="incline">
           ${c.media({ nom: p.image, alt: '', ratio: '4 / 5', classe: 'carte-parfum-media', sizes: '(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px', attrs: 'data-effet="cartes-qui-poppent"' })}
           ${p.statut ? html`<span class="badge${p.statut === 'À venir' ? ' badge--avenir' : ''}">${p.statut}</span>` : ''}
           <span class="carte-parfum-nom">${p.nom}</span>
@@ -56,6 +58,8 @@ export default (c) => html`
       </li>`)}
       <li class="carte-parfum carte-parfum--suite">${c.lien('nos-popcorns', { classe: 'carte-suite-lien', texte: c.t('accueil.parfums.suite') })}</li>
     </ul>
+    </div>
+    <p class="rail-consigne" aria-hidden="true">${c.t('accueil.parfums.glisser')}</p>
   </div>
 </section>
 
@@ -95,7 +99,7 @@ export default (c) => html`
           <path data-fx-trait d="M550 140 C 520 112 490 104 452 102"/>
           <path data-fx-trait d="M396 186 C 410 150 430 120 446 104"/>
         </g>
-        <circle class="carte-ville" cx="290" cy="132" r="6"/><text class="carte-ville-nom" x="280" y="162" text-anchor="end">Clermont-Ferrand</text>
+        <circle class="carte-ville" cx="290" cy="132" r="6"/><text class="carte-ville-nom" x="290" y="170" text-anchor="middle">Clermont-Ferrand</text>
         <g class="carte-point carte-point--atelier"><circle cx="447" cy="102" r="14"/><circle class="carte-onde" cx="447" cy="102" r="14"/></g>
         <text class="carte-nom carte-nom--atelier" x="612" y="66" text-anchor="end">Pont-du-Château · l'atelier</text>
         <circle class="carte-point" cx="80" cy="221" r="9"/><text class="carte-nom" x="40" y="258">Olby · le chèvre</text>
@@ -122,7 +126,7 @@ export default (c) => html`
       <ul class="formats" data-anime="cascade">
         ${c.donnees.formats.map((f) => html`<li><strong>${f.nom}</strong><span>${f.texte}</span></li>`)}
       </ul>
-      <p class="evenements-actions">${c.lien('evenements', { ancre: 'devis', classe: 'bouton bouton--dore', texte: c.t('accueil.evenements.action') })}<span>${c.t('accueil.evenements.delai')}</span></p>
+      <p class="evenements-actions">${c.lien('evenements', { ancre: 'devis', classe: 'bouton bouton--dore', texte: c.t('accueil.evenements.action'), attrs: 'data-survol="magnetique"' })}<span>${c.t('accueil.evenements.delai')}</span></p>
     </div>
   </div>
 </section>
@@ -150,7 +154,7 @@ export default (c) => html`
     <h2 id="appel-titre" data-anime="lignes">${c.t('accueil.appel.titre1')} <span class="dore">${c.t('accueil.appel.titre2')}</span>&nbsp;?</h2>
     <p data-anime>${c.t('accueil.appel.texte')}</p>
     <p class="appel-actions">
-      ${c.lien('contact', { ancre: 'demande', classe: 'bouton bouton--dore', texte: c.t('accueil.appel.action') })}
+      ${c.lien('contact', { ancre: 'demande', classe: 'bouton bouton--dore', texte: c.t('accueil.appel.action'), attrs: 'data-survol="magnetique"' })}
       <a class="bouton bouton--contour-clair" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a>
     </p>
     <p class="appel-mail"><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
