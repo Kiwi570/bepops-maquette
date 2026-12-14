@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et devis · Be POP&#39;s</title>
+<meta name="description" content="Une demande, un événement, une envie ? Écrivez à Be POP&#39;s : réponse sous 48 h avec un devis sur mesure.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bepops-maquette.vercel.app/contact">
+<style>:root{--fond:#FFF3DC;--texte:#1E1410;--voile-fond:#1E1410;--ouverture-fond:#1E1410;--menu-fond:#1E1410}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E1410">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Be POP&#39;s">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et devis · Be POP&#39;s">
+<meta property="og:description" content="Une demande, un événement, une envie ? Écrivez à Be POP&#39;s : réponse sous 48 h avec un devis sur mesure.">
+<meta property="og:url" content="https://bepops-maquette.vercel.app/contact">
+<meta property="og:image" content="https://bepops-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sachet Be POP&#39;s et caramel">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="72"></span><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="298" data-ouverture-objet>
+  <span class="ouverture-grains" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="ouverture-nom">Be POP&#39;s</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Popcorn gourmet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Be POP&#39;s" data-libelle="Accueil">
+      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="40"><span>Be POP&#39;s</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/nos-popcorns" class="menu-lien" data-libelle="Nos popcorns">Nos popcorns</a></li><li style="--i:2"><a href="/evenements" class="menu-lien" data-libelle="Événements">Événements</a></li><li style="--i:3"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:4"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33631711630">Appeler 06 31 71 16 30</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ct-tete fond-creme" id="debut" aria-labelledby="ct-titre">
+  <div class="conteneur ct-tete-grille">
+    <div>
+      <h1 id="ct-titre" data-titre-ouverture><span class="ligne"><span>Une demande,</span></span> <span class="ligne"><span>un événement,</span></span> <span class="ligne"><span class="caramel">une envie ?</span></span></h1>
+      <p class="ct-intro">Remplissez le formulaire : Be POP&#39;s revient vers vous sous 48 h avec un devis sur mesure.</p>
+      <p class="ct-info" data-info-cle>Réponse sous 48 h · <a href="tel:+33631711630">06 31 71 16 30</a></p>
+      <p class="ct-actions"><a class="bouton" href="#demande" data-action-principale data-sans-transition>Écrire ma demande</a></p>
+    </div>
+    <div class="ct-carte fond-chocolat">
+      <figure class="media ct-media" data-prioritaire data-iris-centre style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/contact-sachet-1168.webp" srcset="/assets/images/contact-sachet-480.webp 480w, /assets/images/contact-sachet-640.webp 640w, /assets/images/contact-sachet-1168.webp 1168w" sizes="(max-width: 760px) 40vw, 260px" alt="Sachet Be POP&#39;s, popcorn caramel et cuillère de caramel" width="1168" height="1460" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+      <dl class="ct-coord">
+        <dt>Téléphone</dt><dd><a href="tel:+33631711630">06 31 71 16 30</a></dd>
+        <dt>E-mail</dt><dd><a href="mailto:contact@bepops.fr">contact@bepops.fr</a></dd>
+        <dt>Atelier</dt><dd>63430 Pont-du-Château</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+<section class="demande fond-creme" id="demande" aria-labelledby="demande-titre">
+  <div class="conteneur demande-grille">
+    <h2 id="demande-titre" data-anime="lignes">Votre demande.</h2>
+    <form class="formulaire" data-formulaire data-envoi-pop action="#" novalidate>
+      <fieldset class="champ profil-choix"><legend>Vous êtes</legend>
+        <label><input type="radio" name="profil" value="particulier" checked data-profil><span>Un particulier</span></label>
+        <label><input type="radio" name="profil" value="entreprise" data-profil><span>Une entreprise</span></label>
+      </fieldset>
+      <div class="champs-deux" data-entreprise>
+        <div class="champ"><label for="ct-societe">Société</label><input id="ct-societe" name="societe" autocomplete="organization"></div>
+        <div class="champ"><label for="ct-siren">SIREN (facultatif)</label><input id="ct-siren" name="siren" inputmode="numeric" maxlength="11"></div>
+      </div>
+      <div class="champ"><label for="ct-sujet">Votre demande concerne</label>
+        <select id="ct-sujet" name="sujet">
+          <option value="commande">Une commande</option>
+          <option value="evenement">Un événement</option>
+          <option value="revendeur">Revendre Be POP&#39;s</option>
+          <option value="autre">Autre chose</option>
+        </select></div>
+      <div class="champs-deux">
+        <div class="champ"><label for="ct-prenom">Prénom</label><input id="ct-prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="ct-nom">Nom</label><input id="ct-nom" name="nom" autocomplete="family-name"></div>
+        <div class="champ"><label for="ct-tel">Téléphone</label><input id="ct-tel" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="champ"><label for="ct-email">E-mail</label><input id="ct-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="champ"><label for="ct-message">Message</label><textarea id="ct-message" name="message" rows="5" required></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. <span>Politique de confidentialité · à compléter</span></p>
+      <div class="envoi-zone"><button type="submit" class="bouton envoi-bouton" data-effet="envoi-pop">Envoyer</button><span class="envoi-flocons" aria-hidden="true" data-audit-ignorer><img src="/assets/images/flocon-2.png" alt="" width="120" height="120" style="--i:1"><img src="/assets/images/flocon-3.png" alt="" width="120" height="120" style="--i:2"><img src="/assets/images/flocon-1.png" alt="" width="120" height="120" style="--i:3"><img src="/assets/images/flocon-2.png" alt="" width="120" height="120" style="--i:4"><img src="/assets/images/flocon-3.png" alt="" width="120" height="120" style="--i:5"><img src="/assets/images/flocon-1.png" alt="" width="120" height="120" style="--i:6"></span></div>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="infos fond-kraft" id="infos" aria-labelledby="infos-titre">
+  <div class="conteneur">
+    <h2 id="infos-titre" data-anime="lignes">Bon à savoir.</h2>
+    <dl class="infos-grille" data-anime="cascade">
+      <div><dt>Commandes</dt><dd>Du lundi au vendredi.</dd></div><div><dt>Livraison</dt><dd>En main propre, dans un rayon de 30 km autour de Pont-du-Château, sous 3 à 5 jours ouvrés après validation.</dd></div><div><dt>Événements</dt><dd>Jusqu&#39;à 50 km pour les commandes de plus de 200 €, au moins 48 h à l&#39;avance.</dd></div><div><dt>Nouveautés</dt><dd>Sur Instagram, @bepops.gourmet.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="pied fond-chocolat" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-creme.webp" alt="Be POP&#39;s" width="160" height="149" loading="lazy">
+      <p>Popcorn gourmet artisanal, soufflé à l&#39;air chaud et enrobé à la main à Pont-du-Château.</p>
+    </div>
+    <div>
+      <p><strong>Be POP&#39;s</strong></p>
+      <p>63430 Pont-du-Château<br><a href="tel:+33631711630">06 31 71 16 30</a><br><a href="mailto:contact@bepops.fr">contact@bepops.fr</a><br>Commandes du lundi au vendredi</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Be POP&#39;s</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/bepops.gourmet/" target="_blank" rel="noopener">Instagram @bepops.gourmet</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : formulaires et sélection simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© Be POP&#39;s</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33631711630">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,1602 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Be POP's, popcorn gourmet",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "4d790601fbe00eb3",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 12730,
+      "logo-480.webp": 35668
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Be POP's, popcorn gourmet\", sizes: '240px' })"
+  },
+  "gamme": {
+    "nom": "gamme",
+    "source": "recu/be-pop-s.jpg",
+    "role": "section-fond",
+    "alt": "Les quatre tailles de sachets kraft Be POP's, du S au XL, remplis de popcorn caramel",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "948ac52997a7df66",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 51%"
+    },
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0.3,
+      "y": 11,
+      "l": 94.5,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gamme-640.webp",
+      "gamme-1280.webp",
+      "gamme-1920.webp",
+      "gamme-mobile-640.webp",
+      "gamme-mobile-1080.webp"
+    ],
+    "poids": {
+      "gamme-640.webp": 25402,
+      "gamme-1280.webp": 92480,
+      "gamme-1920.webp": 188396,
+      "gamme-mobile-640.webp": 47674,
+      "gamme-mobile-1080.webp": 124628
+    },
+    "media": "c.media({ nom: 'gamme', alt: \"Les quatre tailles de sachets kraft Be POP's, du S au XL, remplis de popcorn caramel\", cadrage: '50% 51%', cadrageMobile: '50% 51%', sizes: '100vw' })"
+  },
+  "gamme-rang": {
+    "nom": "gamme-rang",
+    "source": "recu/be-pop-s-2.jpg",
+    "role": "ouverture",
+    "alt": "Sachets Be POP's alignés du plus petit au plus grand",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "314a566862d2f7da",
+    "ratio": "2:1",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 46%"
+    },
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0.3,
+      "l": 98.8,
+      "h": 79.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 98,
+      "top": 0,
+      "width": 1842,
+      "height": 921,
+      "source": [
+        2000,
+        921
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gamme-rang-640.webp",
+      "gamme-rang-1280.webp",
+      "gamme-rang-1920.webp",
+      "gamme-rang-mobile-640.webp",
+      "gamme-rang-mobile-1080.webp"
+    ],
+    "poids": {
+      "gamme-rang-640.webp": 23994,
+      "gamme-rang-1280.webp": 88336,
+      "gamme-rang-1920.webp": 158872,
+      "gamme-rang-mobile-640.webp": 54446,
+      "gamme-rang-mobile-1080.webp": 105370
+    },
+    "media": "c.media({ nom: 'gamme-rang', alt: \"Sachets Be POP's alignés du plus petit au plus grand\", cadrage: '50% 46%', cadrageMobile: '50% 46%', sizes: '100vw', priorite: true })"
+  },
+  "parfum-caramel-original": {
+    "nom": "parfum-caramel-original",
+    "source": "recu/popcorn-nature-artisanal-gourmet.jpg",
+    "role": "produit",
+    "alt": "Sachet Caramel L'Original, popcorn caramel et coulure de caramel",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3a4826c11af01c7f",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 9.9,
+      "y": 19.8,
+      "l": 69.3,
+      "h": 75.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 103,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-caramel-original-480.webp",
+      "parfum-caramel-original-640.webp",
+      "parfum-caramel-original-800.webp"
+    ],
+    "poids": {
+      "parfum-caramel-original-480.webp": 20618,
+      "parfum-caramel-original-640.webp": 34022,
+      "parfum-caramel-original-800.webp": 51812
+    },
+    "media": "c.media({ nom: 'parfum-caramel-original', alt: \"Sachet Caramel L'Original, popcorn caramel et coulure de caramel\", cadrage: '48% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-caramel-beurre-sale": {
+    "nom": "parfum-caramel-beurre-sale",
+    "source": "recu/popcorn-caramel-beurre-sale.jpg",
+    "role": "produit",
+    "alt": "Sachet Caramel beurre salé, popcorn et caramel",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c58b4990779d23c4",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 22,
+      "y": 24.9,
+      "l": 52.9,
+      "h": 57.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 3,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-caramel-beurre-sale-480.webp",
+      "parfum-caramel-beurre-sale-640.webp",
+      "parfum-caramel-beurre-sale-800.webp"
+    ],
+    "poids": {
+      "parfum-caramel-beurre-sale-480.webp": 18956,
+      "parfum-caramel-beurre-sale-640.webp": 30602,
+      "parfum-caramel-beurre-sale-800.webp": 44772
+    },
+    "media": "c.media({ nom: 'parfum-caramel-beurre-sale', alt: \"Sachet Caramel beurre salé, popcorn et caramel\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-vanille-bourbon": {
+    "nom": "parfum-vanille-bourbon",
+    "source": "recu/popcorn-vanille-bourbon-artisanal.png",
+    "role": "produit",
+    "alt": "Sachet Vanille Bourbon, popcorn blanc et gousses de vanille",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f3ae67b531b01c35",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 64%",
+    "sujet": {
+      "x": 4.8,
+      "y": 53.3,
+      "l": 75.8,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 48,
+      "top": 0,
+      "width": 993,
+      "height": 1241,
+      "source": [
+        1238,
+        1241
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-vanille-bourbon-480.webp",
+      "parfum-vanille-bourbon-640.webp",
+      "parfum-vanille-bourbon-800.webp"
+    ],
+    "poids": {
+      "parfum-vanille-bourbon-480.webp": 22646,
+      "parfum-vanille-bourbon-640.webp": 33466,
+      "parfum-vanille-bourbon-800.webp": 45466
+    },
+    "media": "c.media({ nom: 'parfum-vanille-bourbon', alt: \"Sachet Vanille Bourbon, popcorn blanc et gousses de vanille\", cadrage: '50% 64%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-chocolat-lait": {
+    "nom": "parfum-chocolat-lait",
+    "source": "recu/popcorn-chocolat-lait-artisanal.png",
+    "role": "produit",
+    "alt": "Sachet Chocolat au lait, popcorn enrobé de chocolat",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "03c4dda64c82857e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 45%",
+    "sujet": {
+      "x": 1.2,
+      "y": 7.7,
+      "l": 98.8,
+      "h": 84.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 251,
+      "top": 0,
+      "width": 981,
+      "height": 1226,
+      "source": [
+        1232,
+        1226
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-chocolat-lait-480.webp",
+      "parfum-chocolat-lait-640.webp",
+      "parfum-chocolat-lait-800.webp"
+    ],
+    "poids": {
+      "parfum-chocolat-lait-480.webp": 22688,
+      "parfum-chocolat-lait-640.webp": 34554,
+      "parfum-chocolat-lait-800.webp": 47766
+    },
+    "media": "c.media({ nom: 'parfum-chocolat-lait', alt: \"Sachet Chocolat au lait, popcorn enrobé de chocolat\", cadrage: '45% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-chocolat-noir": {
+    "nom": "parfum-chocolat-noir",
+    "source": "recu/popcorn-chocolat-noir-fleur.png",
+    "role": "produit",
+    "alt": "Sachet Chocolat noir fleur de sel, popcorn au chocolat noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6d279b0edc1d27d2",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 13.2,
+      "l": 100,
+      "h": 86
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 133,
+      "top": 0,
+      "width": 1001,
+      "height": 1251,
+      "source": [
+        1243,
+        1251
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-chocolat-noir-480.webp",
+      "parfum-chocolat-noir-640.webp",
+      "parfum-chocolat-noir-800.webp"
+    ],
+    "poids": {
+      "parfum-chocolat-noir-480.webp": 23324,
+      "parfum-chocolat-noir-640.webp": 34450,
+      "parfum-chocolat-noir-800.webp": 46890
+    },
+    "media": "c.media({ nom: 'parfum-chocolat-noir', alt: \"Sachet Chocolat noir fleur de sel, popcorn au chocolat noir\", cadrage: '50% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-chevre-miel": {
+    "nom": "parfum-chevre-miel",
+    "source": "recu/popcorn-chevre-miel-artisanal.jpg",
+    "role": "produit",
+    "alt": "Sachet Chèvre Miel, popcorn doré et pot de miel",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4b6e235129720dca",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 5.1,
+      "y": 18.9,
+      "l": 74.4,
+      "h": 76.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 77,
+      "width": 599,
+      "height": 749,
+      "source": [
+        599,
+        921
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "599 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,34 fois (source de 599 px après recadrage)"
+    ],
+    "fichiers": [
+      "parfum-chevre-miel-480.webp",
+      "parfum-chevre-miel-640.webp",
+      "parfum-chevre-miel-800.webp"
+    ],
+    "poids": {
+      "parfum-chevre-miel-480.webp": 18616,
+      "parfum-chevre-miel-640.webp": 27106,
+      "parfum-chevre-miel-800.webp": 35366
+    },
+    "media": "c.media({ nom: 'parfum-chevre-miel', alt: \"Sachet Chèvre Miel, popcorn doré et pot de miel\", cadrage: '48% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-cheddar": {
+    "nom": "parfum-cheddar",
+    "source": "recu/popcorn-cheddar-paprika-piment.jpg",
+    "role": "produit",
+    "alt": "Sachet Cheddar Paprika et Piment de Cayenne, popcorn orangé et cheddar",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7d9b1650776d01dd",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 10.7,
+      "y": 7.9,
+      "l": 79.7,
+      "h": 68.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 135,
+      "top": 0,
+      "width": 994,
+      "height": 1243,
+      "source": [
+        1239,
+        1243
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-cheddar-480.webp",
+      "parfum-cheddar-640.webp",
+      "parfum-cheddar-800.webp"
+    ],
+    "poids": {
+      "parfum-cheddar-480.webp": 19896,
+      "parfum-cheddar-640.webp": 30700,
+      "parfum-cheddar-800.webp": 41968
+    },
+    "media": "c.media({ nom: 'parfum-cheddar', alt: \"Sachet Cheddar Paprika et Piment de Cayenne, popcorn orangé et cheddar\", cadrage: '50% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-curry": {
+    "nom": "parfum-curry",
+    "source": "recu/popcorn-gourmet-curry.png",
+    "role": "produit",
+    "alt": "Sachet Curry, popcorn jaune et pot d'épices",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a9028f6bd7ec580c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 11.2,
+      "y": 9.3,
+      "l": 77.8,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 103,
+      "top": 0,
+      "width": 819,
+      "height": 1024,
+      "source": [
+        1024,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-curry-480.webp",
+      "parfum-curry-640.webp",
+      "parfum-curry-800.webp"
+    ],
+    "poids": {
+      "parfum-curry-480.webp": 24770,
+      "parfum-curry-640.webp": 51318,
+      "parfum-curry-800.webp": 92526
+    },
+    "media": "c.media({ nom: 'parfum-curry', alt: \"Sachet Curry, popcorn jaune et pot d'épices\", cadrage: '50% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "parfum-bleu": {
+    "nom": "parfum-bleu",
+    "source": "recu/popcorn-gourmet-bleu-auvergne.png",
+    "role": "produit",
+    "alt": "Sachet Bleu d'Auvergne, popcorn et morceau de fromage bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "480a836b9b427933",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 42%",
+    "sujet": {
+      "x": 3.2,
+      "y": 6.6,
+      "l": 96.8,
+      "h": 76.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 196,
+      "top": 0,
+      "width": 819,
+      "height": 1024,
+      "source": [
+        1024,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "parfum-bleu-480.webp",
+      "parfum-bleu-640.webp",
+      "parfum-bleu-800.webp"
+    ],
+    "poids": {
+      "parfum-bleu-480.webp": 22338,
+      "parfum-bleu-640.webp": 46388,
+      "parfum-bleu-800.webp": 80164
+    },
+    "media": "c.media({ nom: 'parfum-bleu', alt: \"Sachet Bleu d'Auvergne, popcorn et morceau de fromage bleu\", cadrage: '45% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "epis": {
+    "nom": "epis",
+    "source": "recu/tous-mais-avant-tout-2.jpg",
+    "role": "carte-service",
+    "alt": "Épis de maïs jaunes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5397ec73d28d7139",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 57%",
+    "sujet": {
+      "x": 28,
+      "y": 25.5,
+      "l": 67.1,
+      "h": 74.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 853,
+      "source": [
+        1280,
+        853
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "epis-480.webp",
+      "epis-640.webp",
+      "epis-1168.webp"
+    ],
+    "poids": {
+      "epis-480.webp": 22242,
+      "epis-640.webp": 32060,
+      "epis-1168.webp": 67966
+    },
+    "media": "c.media({ nom: 'epis', alt: \"Épis de maïs jaunes\", cadrage: '46% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "contact-sachet": {
+    "nom": "contact-sachet",
+    "source": "recu/popcorn-caramel-beurre-sale-3.jpg",
+    "role": "carte-service",
+    "alt": "Sachet Be POP's, popcorn caramel et cuillère de caramel",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b5489e827156fd14",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "41% 55%",
+    "sujet": {
+      "x": 9.2,
+      "y": 30.2,
+      "l": 58.7,
+      "h": 52.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.94,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-sachet-480.webp",
+      "contact-sachet-640.webp",
+      "contact-sachet-1168.webp"
+    ],
+    "poids": {
+      "contact-sachet-480.webp": 13598,
+      "contact-sachet-640.webp": 20044,
+      "contact-sachet-1168.webp": 48876
+    },
+    "media": "c.media({ nom: 'contact-sachet', alt: \"Sachet Be POP's, popcorn caramel et cuillère de caramel\", cadrage: '41% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/evenements-ouverture": {
+    "nom": "grok/evenements-ouverture",
+    "source": "recu/grok/evenements-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Longue table de réception au soleil couchant, guirlande lumineuse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "24cb17b229ca8cde",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "55% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/evenements-ouverture-640.webp",
+      "grok/evenements-ouverture-1280.webp",
+      "grok/evenements-ouverture-1920.webp",
+      "grok/evenements-ouverture-mobile-640.webp",
+      "grok/evenements-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/evenements-ouverture-640.webp": 31562,
+      "grok/evenements-ouverture-1280.webp": 83466,
+      "grok/evenements-ouverture-1920.webp": 133964,
+      "grok/evenements-ouverture-mobile-640.webp": 59838,
+      "grok/evenements-ouverture-mobile-1080.webp": 106346
+    },
+    "media": "c.media({ nom: 'grok/evenements-ouverture', alt: \"Longue table de réception au soleil couchant, guirlande lumineuse\", cadrage: '55% 43%', cadrageMobile: '50% 43%', sizes: '100vw', priorite: true })"
+  },
+  "grok/fete": {
+    "nom": "grok/fete",
+    "source": "recu/grok/fete.jpg",
+    "role": "section-fond",
+    "alt": "Table de fête le soir, bocaux, rubans et bougies",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8efab5e3c9e0a36d",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 77%"
+    },
+    "cadrage": "41% 77%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 93.8,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/fete-640.webp",
+      "grok/fete-1280.webp",
+      "grok/fete-1920.webp",
+      "grok/fete-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/fete-640.webp": 23006,
+      "grok/fete-1280.webp": 62444,
+      "grok/fete-1920.webp": 100738,
+      "grok/fete-mobile-640.webp": 37768
+    },
+    "media": "c.media({ nom: 'grok/fete', alt: \"Table de fête le soir, bocaux, rubans et bougies\", cadrage: '41% 77%', cadrageMobile: '50% 77%', sizes: '100vw' })"
+  },
+  "grok/seminaire": {
+    "nom": "grok/seminaire",
+    "source": "recu/grok/seminaire.jpg",
+    "role": "carte-service",
+    "alt": "Pause café d'un séminaire, tasses et carafe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0dff80b5d8d97498",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/seminaire-480.webp",
+      "grok/seminaire-640.webp",
+      "grok/seminaire-1168.webp"
+    ],
+    "poids": {
+      "grok/seminaire-480.webp": 22636,
+      "grok/seminaire-640.webp": 34744,
+      "grok/seminaire-1168.webp": 84654
+    },
+    "media": "c.media({ nom: 'grok/seminaire', alt: \"Pause café d'un séminaire, tasses et carafe\", cadrage: '52% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/pros-epicerie": {
+    "nom": "grok/pros-epicerie",
+    "source": "recu/grok/pros-epicerie.jpg",
+    "role": "carte-service",
+    "alt": "Comptoir en bois d'une épicerie fine, bocaux et paniers",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "50d5e5414fb6399a",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/pros-epicerie-480.webp",
+      "grok/pros-epicerie-640.webp",
+      "grok/pros-epicerie-1168.webp"
+    ],
+    "poids": {
+      "grok/pros-epicerie-480.webp": 29470,
+      "grok/pros-epicerie-640.webp": 45832,
+      "grok/pros-epicerie-1168.webp": 111022
+    },
+    "media": "c.media({ nom: 'grok/pros-epicerie', alt: \"Comptoir en bois d'une épicerie fine, bocaux et paniers\", cadrage: '45% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/pros-cafe": {
+    "nom": "grok/pros-cafe",
+    "source": "recu/grok/pros-cafe.jpg",
+    "role": "carte-service",
+    "alt": "Comptoir de café, cappuccino et petite coupelle",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2b226396da26bae9",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/pros-cafe-480.webp",
+      "grok/pros-cafe-640.webp",
+      "grok/pros-cafe-1168.webp"
+    ],
+    "poids": {
+      "grok/pros-cafe-480.webp": 23252,
+      "grok/pros-cafe-640.webp": 35150,
+      "grok/pros-cafe-1168.webp": 80774
+    },
+    "media": "c.media({ nom: 'grok/pros-cafe', alt: \"Comptoir de café, cappuccino et petite coupelle\", cadrage: '49% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/pros-hotel": {
+    "nom": "grok/pros-hotel",
+    "source": "recu/grok/pros-hotel.jpg",
+    "role": "carte-service",
+    "alt": "Plateau d'accueil sur un lit fait, carafe et verres",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8dc03fa70ddeaf09",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "54% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/pros-hotel-480.webp",
+      "grok/pros-hotel-640.webp",
+      "grok/pros-hotel-1168.webp"
+    ],
+    "poids": {
+      "grok/pros-hotel-480.webp": 24170,
+      "grok/pros-hotel-640.webp": 38326,
+      "grok/pros-hotel-1168.webp": 100898
+    },
+    "media": "c.media({ nom: 'grok/pros-hotel', alt: \"Plateau d'accueil sur un lit fait, carafe et verres\", cadrage: '54% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/grains": {
+    "nom": "grok/grains",
+    "source": "recu/grok/grains.jpg",
+    "role": "section-fond",
+    "alt": "Grains de maïs dorés qui coulent d'une pelle en bois",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c5f42dd432136485",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "62% 48%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/grains-640.webp",
+      "grok/grains-1280.webp",
+      "grok/grains-1920.webp",
+      "grok/grains-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/grains-640.webp": 25994,
+      "grok/grains-1280.webp": 69990,
+      "grok/grains-1920.webp": 113232,
+      "grok/grains-mobile-640.webp": 49220
+    },
+    "media": "c.media({ nom: 'grok/grains', alt: \"Grains de maïs dorés qui coulent d'une pelle en bois\", cadrage: '62% 48%', cadrageMobile: '50% 48%', sizes: '100vw' })"
+  },
+  "grok/caramel": {
+    "nom": "grok/caramel",
+    "source": "recu/grok/caramel.jpg",
+    "role": "section-fond",
+    "alt": "Ruban de caramel ambré qui coule sur fond chocolat",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b2e855fe1aae8463",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "75% 58%",
+    "sujet": {
+      "x": 43.8,
+      "y": 0,
+      "l": 56.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/caramel-640.webp",
+      "grok/caramel-1280.webp",
+      "grok/caramel-1920.webp",
+      "grok/caramel-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/caramel-640.webp": 10604,
+      "grok/caramel-1280.webp": 26512,
+      "grok/caramel-1920.webp": 44824,
+      "grok/caramel-mobile-640.webp": 33640
+    },
+    "media": "c.media({ nom: 'grok/caramel', alt: \"Ruban de caramel ambré qui coule sur fond chocolat\", cadrage: '75% 58%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  }
+}

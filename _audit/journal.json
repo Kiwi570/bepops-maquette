@@ -1,0 +1,191 @@
+{
+  "projet": "bepops-maquette",
+  "client": "Nom du client",
+  "siteActuel": "site-actuel-du-client.fr",
+  "fuseau": "Europe/Paris",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "analyse, bibliothèque et questions",
+          "budget": 15,
+          "debut": "2026-12-14T20:32:35+01:00",
+          "fin": "2026-12-14T20:39:40+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "plans, images du site et document Grok",
+          "budget": 5,
+          "debut": "2026-12-14T20:48:04+01:00",
+          "fin": "2026-12-14T20:51:45+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "construction : le moment de l'accueil",
+          "budget": 15,
+          "debut": "2026-12-14T20:51:45+01:00",
+          "fin": "2026-12-14T21:01:20+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "construction : reste de l'accueil",
+          "budget": 20,
+          "debut": "2026-12-14T21:01:20+01:00",
+          "fin": "2026-12-14T21:06:03+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "construction : petites animations de l'accueil",
+          "budget": 5,
+          "debut": "2026-12-14T21:06:03+01:00",
+          "fin": "2026-12-14T21:10:59+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+          "budget": 5,
+          "debut": "2026-12-14T21:14:48+01:00",
+          "fin": "2026-12-14T21:19:06+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "construction : pages d'onglet",
+          "budget": 20,
+          "debut": "2026-12-14T21:10:59+01:00",
+          "fin": "2026-12-14T21:14:48+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "construction : contact et page de catégorie",
+          "budget": 10,
+          "debut": "",
+          "fin": ""
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 40,
+          "debut": "2026-12-14T21:25:36+01:00",
+          "fin": "2026-12-14T22:10:27+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-14T22:10:27+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "zip des images du site",
+          "debut": "2026-12-14T20:32:50+01:00",
+          "fin": "2026-12-14T20:35:31+01:00",
+          "horloge": true
+        },
+        {
+          "pour": "réponses aux questions",
+          "debut": "2026-12-14T20:39:40+01:00",
+          "fin": "2026-12-14T20:48:04+01:00",
+          "horloge": true
+        },
+        {
+          "pour": "réponse à l'aperçu",
+          "debut": "2026-12-14T21:19:06+01:00",
+          "fin": "2026-12-14T21:25:36+01:00",
+          "horloge": true
+        }
+      ],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "le geste",
+        "phrase": "Le visiteur maintient le bouton d'air chaud : les grains de maïs sautent, chauffent et éclatent un à un en popcorn qui remplit l'écran. Il comprend comment Be POP's travaille : soufflé à l'air chaud, sans ajout de matière grasse, maïs sans OGM d'origine France, fait main. Il peut ensuite choisir parmi les neuf parfums, de 4,00 à 4,50 €.",
+        "forme": "sur place",
+        "avance": "main",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 2,
+        "passes": 4,
+        "minutesDePasses": 38,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261214-212552-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T21:25:52+01:00",
+            "fin": "2026-12-14T21:39:43+01:00",
+            "minutes": 13.8,
+            "echecs": 2,
+            "aRegarder": 34,
+            "statut": "échecs",
+            "parControle": {
+              "premier écran : bouton principal hors de l’écran": 1,
+              "lien profond": 1
+            }
+          },
+          {
+            "id": "20261214-214206-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T21:42:06+01:00",
+            "fin": "2026-12-14T21:55:53+01:00",
+            "minutes": 13.8,
+            "echecs": 1,
+            "aRegarder": 19,
+            "statut": "échecs",
+            "parControle": {
+              "lien profond": 1
+            }
+          },
+          {
+            "id": "20261214-215815-standard-partiel",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "fichiers,parcours",
+            "debut": "2026-12-14T21:58:15+01:00",
+            "fin": "2026-12-14T22:01:52+01:00",
+            "minutes": 3.6,
+            "echecs": 0,
+            "aRegarder": 5,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261214-220153-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "mesures,ecran",
+            "debut": "2026-12-14T22:01:53+01:00",
+            "fin": "2026-12-14T22:08:28+01:00",
+            "minutes": 6.6,
+            "echecs": 0,
+            "aRegarder": 10,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261214-212552-standard",
+          "echecs": 2,
+          "parControle": {
+            "premier écran : bouton principal hors de l’écran": 1,
+            "lien profond": 1
+          }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    }
+  ]
+}

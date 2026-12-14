@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Be POP&#39;s : popcorn gourmet artisanal, soufflé à l&#39;air chaud</title>
+<meta name="description" content="Popcorn gourmet fait main à Pont-du-Château : soufflé à l&#39;air chaud, sans ajout de matière grasse, neuf parfums sucrés ou salés. Événements et professionnels.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bepops-maquette.vercel.app/">
+<style>:root{--fond:#FFF3DC;--texte:#1E1410;--voile-fond:#1E1410;--ouverture-fond:#1E1410;--menu-fond:#1E1410}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E1410">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Be POP&#39;s">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Be POP&#39;s : popcorn gourmet artisanal, soufflé à l&#39;air chaud">
+<meta property="og:description" content="Popcorn gourmet fait main à Pont-du-Château : soufflé à l&#39;air chaud, sans ajout de matière grasse, neuf parfums sucrés ou salés. Événements et professionnels.">
+<meta property="og:url" content="https://bepops-maquette.vercel.app/">
+<meta property="og:image" content="https://bepops-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sachets Be POP&#39;s du S au XL, popcorn caramel">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="72"></span><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="298" data-ouverture-objet>
+  <span class="ouverture-grains" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="ouverture-nom">Be POP&#39;s</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Popcorn gourmet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Be POP&#39;s" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="40"><span>Be POP&#39;s</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/nos-popcorns" class="menu-lien" data-libelle="Nos popcorns">Nos popcorns</a></li><li style="--i:2"><a href="/evenements" class="menu-lien" data-libelle="Événements">Événements</a></li><li style="--i:3"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:4"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33631711630">Appeler 06 31 71 16 30</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="pop ecran fond-chocolat" id="debut" data-moment data-effet="pop" aria-labelledby="pop-titre">
+  <canvas class="pop-canvas" data-pop-canvas aria-hidden="true" data-audit-ignorer></canvas>
+  <div class="pop-texte">
+    <p class="pop-surtitre">Popcorn gourmet artisanal</p>
+    <h1 class="pop-titre" id="pop-titre" data-titre-ouverture><span class="ligne"><span>Croquant,</span></span> <span class="ligne"><span class="dore">doré</span></span> <span class="ligne"><span>et plein de caractère.</span></span></h1>
+    <p class="pop-intro masque-ecran-bas">Be POP&#39;s souffle son maïs à l&#39;air chaud, puis l&#39;enrobe à la main : caramel, chocolat, chèvre miel, cheddar paprika…</p>
+    <p class="pop-actions">
+      <a href="/nos-popcorns" class="bouton bouton--dore" data-libelle="Nos popcorns" data-action-principale data-survol="magnetique">Voir les neuf parfums</a>
+      <a href="/contact#demande" class="bouton bouton--contour-clair pop-devis" data-libelle="Contact">Demander un devis</a>
+    </p>
+    <p class="pop-info" data-info-cle>Neuf parfums, de 4,00 € à 4,50 €</p>
+    <ul class="pop-engagements" aria-label="Maintenez le bouton appuyé, ou appuyez plusieurs fois : les grains de maïs éclatent.">
+      <li data-engagement="1"><span class="pop-coche" aria-hidden="true"></span><span>Soufflé à l&#39;air chaud</span></li><li data-engagement="2"><span class="pop-coche" aria-hidden="true"></span><span>Sans matière grasse au soufflage</span></li><li data-engagement="3"><span class="pop-coche" aria-hidden="true"></span><span>Fait main, en petites quantités</span></li><li data-engagement="4"><span class="pop-coche" aria-hidden="true"></span><span>Maïs sans OGM, origine France</span></li>
+    </ul>
+    <p class="visuellement-cache" role="status" data-pop-annonce></p>
+  </div>
+  <div class="pop-machine">
+    <button type="button" class="pop-bouton" data-pop-bouton data-iris-centre="disque" aria-describedby="pop-aide">
+      <span class="pop-bouton-nom">Air chaud</span>
+      <span class="pop-bouton-consigne">Maintenez</span>
+    </button>
+    <p id="pop-aide" class="visuellement-cache">Maintenez le bouton appuyé, ou appuyez plusieurs fois : les grains de maïs éclatent.</p>
+    <p class="visuellement-cache" data-pop-fini hidden>Le popcorn est prêt. Il ne manque que le parfum.</p>
+    <button type="button" class="pop-rejouer" data-pop-rejouer hidden>Encore !</button>
+  </div>
+</section>
+<section class="parfums fond-creme" id="parfums" aria-labelledby="parfums-titre">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 id="parfums-titre" data-anime="lignes">Neuf parfums, <span class="caramel">sucrés</span> ou salés.</h2>
+      <div>
+        <p data-anime>Du caramel L&#39;Original au chèvre miel, chaque parfum est enrobé à la main. Deux nouveautés salées, deux autres en préparation.</p>
+        <div class="filtres" role="group" aria-label="Filtrer les parfums" data-filtres="accueil">
+          <button type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+          <button type="button" data-filtre="sucre" aria-pressed="false">Sucrés</button>
+          <button type="button" data-filtre="sale" aria-pressed="false">Salés</button>
+        </div>
+      </div>
+    </div>
+    <ul class="parfums-grille" data-cartes-pop>
+      <li class="carte-parfum" data-famille="sucre" style="--i:0">
+        <a href="/nos-popcorns#caramel-original" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-caramel-original-800.webp" srcset="/assets/images/parfum-caramel-original-480.webp 480w, /assets/images/parfum-caramel-original-640.webp 640w, /assets/images/parfum-caramel-original-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="carte-parfum-nom">Caramel L&#39;Original</span>
+          <span class="carte-parfum-prix" data-prix>4,00 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sucre" style="--i:1">
+        <a href="/nos-popcorns#caramel-beurre-sale" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-caramel-beurre-sale-800.webp" srcset="/assets/images/parfum-caramel-beurre-sale-480.webp 480w, /assets/images/parfum-caramel-beurre-sale-640.webp 640w, /assets/images/parfum-caramel-beurre-sale-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge">Votre préféré</span>
+          <span class="carte-parfum-nom">Caramel beurre salé</span>
+          <span class="carte-parfum-prix" data-prix>4,00 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sucre" style="--i:2">
+        <a href="/nos-popcorns#vanille-bourbon" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-vanille-bourbon-800.webp" srcset="/assets/images/parfum-vanille-bourbon-480.webp 480w, /assets/images/parfum-vanille-bourbon-640.webp 640w, /assets/images/parfum-vanille-bourbon-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="carte-parfum-nom">Vanille Bourbon</span>
+          <span class="carte-parfum-prix" data-prix>4,00 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sucre" style="--i:3">
+        <a href="/nos-popcorns#chocolat-lait" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-chocolat-lait-800.webp" srcset="/assets/images/parfum-chocolat-lait-480.webp 480w, /assets/images/parfum-chocolat-lait-640.webp 640w, /assets/images/parfum-chocolat-lait-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="carte-parfum-nom">Chocolat au lait</span>
+          <span class="carte-parfum-prix" data-prix>4,50 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sucre" style="--i:4">
+        <a href="/nos-popcorns#chocolat-noir" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-chocolat-noir-800.webp" srcset="/assets/images/parfum-chocolat-noir-480.webp 480w, /assets/images/parfum-chocolat-noir-640.webp 640w, /assets/images/parfum-chocolat-noir-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="carte-parfum-nom">Chocolat noir fleur de sel</span>
+          <span class="carte-parfum-prix" data-prix>4,50 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sale" style="--i:5">
+        <a href="/nos-popcorns#chevre-miel" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-chevre-miel-800.webp" srcset="/assets/images/parfum-chevre-miel-480.webp 480w, /assets/images/parfum-chevre-miel-640.webp 640w, /assets/images/parfum-chevre-miel-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge">Nouveauté</span>
+          <span class="carte-parfum-nom">Chèvre Miel</span>
+          <span class="carte-parfum-prix" data-prix>4,00 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sale" style="--i:6">
+        <a href="/nos-popcorns#cheddar" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-cheddar-800.webp" srcset="/assets/images/parfum-cheddar-480.webp 480w, /assets/images/parfum-cheddar-640.webp 640w, /assets/images/parfum-cheddar-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge">Nouveauté</span>
+          <span class="carte-parfum-nom">Cheddar Paprika &amp; Piment de Cayenne</span>
+          <span class="carte-parfum-prix" data-prix>4,00 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sale" style="--i:7">
+        <a href="/nos-popcorns#curry" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-curry-800.webp" srcset="/assets/images/parfum-curry-480.webp 480w, /assets/images/parfum-curry-640.webp 640w, /assets/images/parfum-curry-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge badge--avenir">À venir</span>
+          <span class="carte-parfum-nom">Curry</span>
+          <span class="carte-parfum-prix" data-prix>4,00 €</span>
+        </a>
+      </li><li class="carte-parfum" data-famille="sale" style="--i:8">
+        <a href="/nos-popcorns#bleu" data-libelle="Nos popcorns" class="carte-parfum-lien">
+          <figure class="media carte-parfum-media" data-effet="cartes-qui-poppent" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-bleu-800.webp" srcset="/assets/images/parfum-bleu-480.webp 480w, /assets/images/parfum-bleu-640.webp 640w, /assets/images/parfum-bleu-800.webp 800w" sizes="(max-width: 760px) 46vw, (max-width: 1100px) 30vw, 230px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge badge--avenir">À venir</span>
+          <span class="carte-parfum-nom">Bleu d&#39;Auvergne</span>
+          <span class="carte-parfum-prix" data-prix>4,50 €</span>
+        </a>
+      </li>
+      <li class="carte-parfum carte-parfum--suite"><a href="/nos-popcorns" class="carte-suite-lien" data-libelle="Nos popcorns">Ingrédients, allergènes et tailles</a></li>
+    </ul>
+  </div>
+</section>
+<section class="tailles fond-kraft" id="tailles" aria-labelledby="tailles-titre">
+  <div class="conteneur tailles-grille">
+    <figure class="media tailles-media" data-fx="parallaxe" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gamme-mobile-640.webp 640w, /assets/images/gamme-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/gamme-1280.webp" srcset="/assets/images/gamme-640.webp 640w, /assets/images/gamme-1280.webp 1280w, /assets/images/gamme-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Les quatre tailles de sachets kraft Be POP&#39;s, du S au XL" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 id="tailles-titre" data-anime="lignes">Du S au XL, le même croquant.</h2>
+      <p data-anime>Chaque parfum se décline en quatre sachets kraft, avec une fenêtre pour voir le popcorn.</p>
+      <ul class="jauges" data-jauges>
+        <li>
+          <span class="jauge-lettre">S</span>
+          <span class="jauge-corps"><span class="jauge-volume">≈ 0,5 L</span><span class="jauge-barre"><i style="--v:0.1" data-effet="jauge-contenances"></i></span><span class="jauge-usage">Pour découvrir, ou à offrir aux convives</span></span>
+        </li><li>
+          <span class="jauge-lettre">M</span>
+          <span class="jauge-corps"><span class="jauge-volume">≈ 1 L</span><span class="jauge-barre"><i style="--v:0.2" data-effet="jauge-contenances"></i></span><span class="jauge-usage">En solo, ou en en-cas</span></span>
+        </li><li>
+          <span class="jauge-lettre">L</span>
+          <span class="jauge-corps"><span class="jauge-volume">≈ 2,5 L</span><span class="jauge-barre"><i style="--v:0.5" data-effet="jauge-contenances"></i></span><span class="jauge-usage">En duo, ou pour un gros gourmand</span></span>
+        </li><li>
+          <span class="jauge-lettre">XL</span>
+          <span class="jauge-corps"><span class="jauge-volume">≈ 5 L</span><span class="jauge-barre"><i style="--v:1" data-effet="jauge-contenances"></i></span><span class="jauge-usage">À partager en famille ou entre amis</span></span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="dedans fond-creme" id="dedans" aria-labelledby="dedans-titre">
+  <div class="conteneur dedans-grille">
+    <div>
+      <h2 id="dedans-titre" data-anime="lignes">Des voisins dans chaque sachet.</h2>
+      <p data-anime>Be POP&#39;s enrobe son popcorn à Pont-du-Château, en petites quantités, avec des producteurs d&#39;à côté dès que c&#39;est possible.</p>
+      <ul class="voisins" data-anime="cascade">
+        <li><strong>Miel de Moissat</strong><span>dans le Chèvre Miel</span></li><li><strong>Chèvre d&#39;Olby</strong><span>dans le Chèvre Miel</span></li><li><strong>Chocolat de Mathieu Arthaud</strong><span>chocolatier à Cournon-d&#39;Auvergne, dans le Chocolat au lait</span></li><li><strong>Sans conservateurs ni colorants</strong><span>dans toutes les recettes</span></li>
+      </ul>
+      <p><a href="/notre-histoire" class="lien-fleche" data-libelle="Notre histoire">Lire notre histoire</a></p>
+    </div>
+    <figure class="carte-voisins" data-visuel>
+      <svg viewBox="0 0 620 300" role="img" aria-labelledby="carte-voisins-titre" data-fx="trace" data-effet="circuit-court">
+        <title id="carte-voisins-titre">Carte des producteurs voisins autour de Pont-du-Château</title>
+        <path class="carte-fond" d="M30 70 C 120 20 260 30 380 40 S 580 50 600 120 S 560 270 430 280 S 140 290 60 250 S -10 130 30 70 Z"/>
+        <text class="carte-dep" x="52" y="66">Puy-de-Dôme</text>
+        <g class="carte-traits">
+          <path data-fx-trait d="M80 220 C 200 120 330 90 446 102"/>
+          <path data-fx-trait d="M550 140 C 520 112 490 104 452 102"/>
+          <path data-fx-trait d="M396 186 C 410 150 430 120 446 104"/>
+        </g>
+        <circle class="carte-ville" cx="290" cy="132" r="6"/><text class="carte-ville-nom" x="280" y="162" text-anchor="end">Clermont-Ferrand</text>
+        <g class="carte-point carte-point--atelier"><circle cx="447" cy="102" r="14"/><circle class="carte-onde" cx="447" cy="102" r="14"/></g>
+        <text class="carte-nom carte-nom--atelier" x="612" y="66" text-anchor="end">Pont-du-Château · l'atelier</text>
+        <circle class="carte-point" cx="80" cy="221" r="9"/><text class="carte-nom" x="40" y="258">Olby · le chèvre</text>
+        <circle class="carte-point" cx="551" cy="140" r="9"/><text class="carte-nom" x="612" y="182" text-anchor="end">Moissat · le miel</text>
+        <circle class="carte-point" cx="396" cy="186" r="9"/><text class="carte-nom" x="396" y="230" text-anchor="middle">Cournon · le chocolat</text>
+      </svg>
+      <figcaption>Les producteurs cités sur les fiches des parfums. Carte schématique.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="evenements fond-chocolat" id="evenements" aria-labelledby="evenements-titre">
+  <div class="conteneur evenements-grille">
+    <div class="evenements-visuel">
+      <figure class="media evenements-media" data-grok data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 5;--cadrage-mobile:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/fete-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/grok/fete-1280.webp" srcset="/assets/images/grok/fete-640.webp 640w, /assets/images/grok/fete-1280.webp 1280w, /assets/images/grok/fete-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 42vw" alt="Table de fête le soir, bocaux, rubans et bougies" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="confettis" aria-hidden="true" data-audit-ignorer data-confettis>
+        <img src="/assets/images/flocon-2.png" alt="" width="120" height="120" loading="lazy" style="--i:1" data-effet="confettis-popcorn"><img src="/assets/images/flocon-3.png" alt="" width="120" height="120" loading="lazy" style="--i:2" data-effet="confettis-popcorn"><img src="/assets/images/flocon-1.png" alt="" width="120" height="120" loading="lazy" style="--i:3" data-effet="confettis-popcorn"><img src="/assets/images/flocon-2.png" alt="" width="120" height="120" loading="lazy" style="--i:4" data-effet="confettis-popcorn"><img src="/assets/images/flocon-3.png" alt="" width="120" height="120" loading="lazy" style="--i:5" data-effet="confettis-popcorn"><img src="/assets/images/flocon-1.png" alt="" width="120" height="120" loading="lazy" style="--i:6" data-effet="confettis-popcorn"><img src="/assets/images/flocon-2.png" alt="" width="120" height="120" loading="lazy" style="--i:7" data-effet="confettis-popcorn">
+      </div>
+    </div>
+    <div>
+      <p class="surtitre">Mariages, baptêmes, anniversaires, séminaires</p>
+      <h2 id="evenements-titre" data-anime="lignes">Un bar à popcorn pour la fête.</h2>
+      <p data-anime>Boutiques éphémères et cadeaux d&#39;entreprise aussi : Be POP&#39;s prépare le popcorn de vos invités, sur devis.</p>
+      <ul class="formats" data-anime="cascade">
+        <li><strong>Bar à popcorn</strong><span>Le grand classique des mariages : vos invités se servent.</span></li><li><strong>Petits paquets</strong><span>Personnalisés ou non, un par invité.</span></li><li><strong>Vrac</strong><span>De grands conditionnements pour les buffets et les pauses.</span></li>
+      </ul>
+      <p class="evenements-actions"><a href="/evenements#devis" class="bouton bouton--dore" data-libelle="Événements">Demander un devis</a><span>Réponse sous 48 h</span></p>
+    </div>
+  </div>
+</section>
+<section class="pros fond-creme" id="pros" aria-labelledby="pros-titre">
+  <div class="conteneur pros-grille">
+    <div class="pros-rayon" data-visuel aria-hidden="true">
+      <span class="pros-onde" data-effet="zone-30km"></span><span class="pros-onde pros-onde--2"></span><span class="pros-onde pros-onde--3"></span>
+      <span class="pros-chiffre">30<small>km</small></span>
+    </div>
+    <div>
+      <h2 id="pros-titre" data-anime="lignes">Sur le comptoir des pros.</h2>
+      <p data-anime>Be POP&#39;s se vend dans les lieux qui aiment les bonnes choses, et livre en main propre dans un rayon de 30 km autour de Pont-du-Château.</p>
+      <ul class="pros-liste" data-anime="cascade">
+        <li>Épiceries fines</li><li>Coffee shops</li><li>Boutiques spécialisées</li><li>Hôtels et maisons d&#39;hôtes</li><li>Agences événementielles</li><li>Bureaux</li>
+      </ul>
+      <p><a href="/professionnels" class="bouton bouton--chocolat" data-libelle="Professionnels">Vendre Be POP&#39;s</a></p>
+    </div>
+  </div>
+</section>
+<section class="appel fond-chocolat" id="appel" aria-labelledby="appel-titre">
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/caramel-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/caramel-1280.webp" srcset="/assets/images/grok/caramel-640.webp 640w, /assets/images/grok/caramel-1280.webp 1280w, /assets/images/grok/caramel-1920.webp 1920w" sizes="100vw" alt="Ruban de caramel ambré qui coule" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur appel-boite">
+    <h2 id="appel-titre" data-anime="lignes">Une demande, un événement, une <span class="dore">envie</span>&nbsp;?</h2>
+    <p data-anime>Écrivez-nous : Be POP&#39;s revient vers vous sous 48 h avec un devis sur mesure.</p>
+    <p class="appel-actions">
+      <a href="/contact#demande" class="bouton bouton--dore" data-libelle="Contact">Demander un devis</a>
+      <a class="bouton bouton--contour-clair" href="tel:+33631711630">06 31 71 16 30</a>
+    </p>
+    <p class="appel-mail"><a href="mailto:contact@bepops.fr">contact@bepops.fr</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-chocolat" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-creme.webp" alt="Be POP&#39;s" width="160" height="149" loading="lazy">
+      <p>Popcorn gourmet artisanal, soufflé à l&#39;air chaud et enrobé à la main à Pont-du-Château.</p>
+    </div>
+    <div>
+      <p><strong>Be POP&#39;s</strong></p>
+      <p>63430 Pont-du-Château<br><a href="tel:+33631711630">06 31 71 16 30</a><br><a href="mailto:contact@bepops.fr">contact@bepops.fr</a><br>Commandes du lundi au vendredi</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Be POP&#39;s</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/bepops.gourmet/" target="_blank" rel="noopener">Instagram @bepops.gourmet</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : formulaires et sélection simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© Be POP&#39;s</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33631711630">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

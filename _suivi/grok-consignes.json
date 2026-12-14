@@ -1,0 +1,112 @@
+{
+  "client": "Be POP's",
+  "activite": "commerce",
+  "direction": "Le pop",
+  "date": "2026-12-14T19:51:09.085Z",
+  "images": [
+    {
+      "nom": "grok/evenements-ouverture",
+      "fichier": "evenements-ouverture.jpg",
+      "page": "evenements",
+      "emplacement": "Événements · ouverture, à droite du titre",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A long outdoor reception table at golden hour, white linen tablecloth, eucalyptus garland, small vases of wild flowers, empty glass jars with wooden scoops, warm string lights above, guests only as soft out-of-focus silhouettes far in the background. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/fete",
+      "fichier": "fete.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · bande Événements, photo à gauche",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A festive dessert table at an evening party, candles, glass jars with wooden scoops, satin ribbons, a few paper confetti on the tablecloth, warm bokeh lights in the background, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/seminaire",
+      "fichier": "seminaire.jpg",
+      "page": "evenements",
+      "emplacement": "Événements · carte Séminaires et entreprises",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Eye-level photograph of a bright coffee break table in a modern meeting room, ceramic cups, a glass carafe of water, small empty ceramic bowls, chairs pushed in, large window with soft daylight, nobody in the frame. Landscape composition, aspect ratio 3:2. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pros-epicerie",
+      "fichier": "pros-epicerie.jpg",
+      "page": "professionnels",
+      "emplacement": "Professionnels · carte Épiceries fines",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Eye-level photograph of the light oak counter of a small fine-food grocery, wicker baskets, unlabeled glass jars of honey and jam on shelves softly blurred, a brass scale, warm afternoon light, nobody in the frame. Landscape composition, aspect ratio 3:2. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pros-cafe",
+      "fichier": "pros-cafe.jpg",
+      "page": "professionnels",
+      "emplacement": "Professionnels · carte Coffee shops",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Eye-level photograph of a coffee shop counter in morning light, a cappuccino in a ceramic cup and a small empty ceramic bowl on the wooden counter, espresso machine softly blurred behind, plants, nobody in the frame. Landscape composition, aspect ratio 3:2. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pros-hotel",
+      "fichier": "pros-hotel.jpg",
+      "page": "professionnels",
+      "emplacement": "Professionnels · carte Hôtels et maisons d'hôtes",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Eye-level photograph of a welcome tray on a neatly made bed with white linen, a glass carafe, two glasses, a folded linen napkin and a small empty ceramic bowl, soft daylight through sheer curtains, nobody in the frame. Landscape composition, aspect ratio 3:2. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/grains",
+      "fichier": "grains.jpg",
+      "page": "notre-histoire",
+      "emplacement": "Notre histoire · section Du grain au sachet",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro of dried golden corn kernels pouring from a light wooden scoop onto natural linen, warm side light, shallow depth of field, lots of calm empty linen on one side. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/caramel",
+      "fichier": "caramel.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · grand appel final, fond",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro of a glossy ribbon of amber caramel slowly falling and folding on itself, deep dark chocolate brown background, warm highlights, the caramel on the right third, wide calm dark space on the left. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, warm, joyful, gourmet mood, palette of warm butter cream, dark chocolate brown, caramel amber, kraft paper beige, soft warm side light, golden hour glow, gentle shadows, tactile kraft paper, linen, light oak wood, glass jars, caramel amber, set in a cosy, warm, natural-light setting on any season, cosy and festive, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

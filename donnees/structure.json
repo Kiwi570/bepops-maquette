@@ -1,0 +1,8 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Nom du client",
+  "url": "https://nom-du-client-maquette.vercel.app/",
+  "telephone": "+33123456789",
+  "description": { "fr": "Description réelle tirée du relevé, à compléter.", "en": "Real description from the survey, to be completed." }
+}

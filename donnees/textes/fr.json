@@ -1,0 +1,384 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander un devis",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Suivre Be POP's",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette : formulaires et sélection simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Popcorn gourmet",
+    "mentions": "Mentions légales · à compléter",
+    "confidentialite": "Politique de confidentialité · à compléter",
+    "instagram": "Instagram @bepops.gourmet",
+    "pied": "Popcorn gourmet artisanal, soufflé à l'air chaud et enrobé à la main à Pont-du-Château.",
+    "commandes": "Commandes du lundi au vendredi",
+    "selection": "Ma sélection"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Be POP's : popcorn gourmet artisanal, soufflé à l'air chaud",
+      "description": "Popcorn gourmet fait main à Pont-du-Château : soufflé à l'air chaud, sans ajout de matière grasse, neuf parfums sucrés ou salés. Événements et professionnels.",
+      "nav": "Accueil",
+      "partageAlt": "Sachets Be POP's du S au XL, popcorn caramel",
+      "accroche": "Croquant, doré et plein de caractère"
+    },
+    "nos-popcorns": {
+      "titre": "Nos popcorns : neuf parfums, sucrés ou salés · Be POP's",
+      "description": "Caramel, vanille Bourbon, chocolat, chèvre miel, cheddar paprika : les parfums Be POP's, leurs ingrédients, leurs allergènes et leurs quatre tailles.",
+      "nav": "Nos popcorns",
+      "partageAlt": "La gamme de sachets Be POP's",
+      "accroche": "Neuf parfums, quatre tailles"
+    },
+    "evenements": {
+      "titre": "Événements : bar à popcorn, paquets personnalisés · Be POP's",
+      "description": "Mariages, baptêmes, anniversaires, séminaires, boutiques éphémères, cadeaux d'entreprise : bar à popcorn, petits paquets et vrac, sur devis sous 48 h.",
+      "nav": "Événements",
+      "partageAlt": "Table de réception au soleil couchant",
+      "accroche": "Bar à popcorn et petits paquets"
+    },
+    "professionnels": {
+      "titre": "Professionnels : vendez Be POP's · Be POP's",
+      "description": "Épiceries fines, coffee shops, hôtels, maisons d'hôtes, bureaux : Be POP's livre en main propre autour de Pont-du-Château.",
+      "nav": "Professionnels",
+      "partageAlt": "Comptoir d'épicerie fine",
+      "accroche": "Sur votre comptoir"
+    },
+    "notre-histoire": {
+      "titre": "Notre histoire : un popcorn qui croquait · Be POP's",
+      "description": "Un voyage au Canada, des essais, puis Be POP's : du popcorn fait main, en petites quantités, avec des saveurs d'ici.",
+      "nav": "Notre histoire",
+      "partageAlt": "Grains de maïs dorés",
+      "accroche": "Un popcorn qui croquait"
+    },
+    "contact": {
+      "titre": "Contact et devis · Be POP's",
+      "description": "Une demande, un événement, une envie ? Écrivez à Be POP's : réponse sous 48 h avec un devis sur mesure.",
+      "nav": "Contact",
+      "partageAlt": "Sachet Be POP's et caramel",
+      "accroche": "Une demande, un événement, une envie ?"
+    },
+    "404": {
+      "titre": "Page introuvable · Be POP's",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "pop": {
+      "surtitre": "Popcorn gourmet artisanal",
+      "titre1": "Croquant,",
+      "titre2": "doré",
+      "titre3": "et plein de caractère.",
+      "texte": "Be POP's souffle son maïs à l'air chaud, puis l'enrobe à la main : caramel, chocolat, chèvre miel, cheddar paprika…",
+      "action": "Voir les neuf parfums",
+      "devis": "Demander un devis",
+      "info": "Neuf parfums, de 4,00 € à 4,50 €",
+      "bouton": "Air chaud",
+      "consigne": "Maintenez",
+      "aide": "Maintenez le bouton appuyé, ou appuyez plusieurs fois : les grains de maïs éclatent.",
+      "rejouer": "Encore !",
+      "e1": "Soufflé à l'air chaud",
+      "e2": "Sans matière grasse au soufflage",
+      "e3": "Fait main, en petites quantités",
+      "e4": "Maïs sans OGM, origine France",
+      "fini": "Le popcorn est prêt. Il ne manque que le parfum."
+    },
+    "parfums": {
+      "titre1": "Neuf parfums,",
+      "titre2": "sucrés",
+      "titre3": "ou salés.",
+      "texte": "Du caramel L'Original au chèvre miel, chaque parfum est enrobé à la main. Deux nouveautés salées, deux autres en préparation.",
+      "filtrer": "Filtrer les parfums",
+      "tout": "Tout",
+      "sucres": "Sucrés",
+      "sales": "Salés",
+      "suite": "Ingrédients, allergènes et tailles"
+    },
+    "tailles": {
+      "titre": "Du S au XL, le même croquant.",
+      "texte": "Chaque parfum se décline en quatre sachets kraft, avec une fenêtre pour voir le popcorn.",
+      "alt": "Les quatre tailles de sachets kraft Be POP's, du S au XL"
+    },
+    "dedans": {
+      "titre": "Des voisins dans chaque sachet.",
+      "texte": "Be POP's enrobe son popcorn à Pont-du-Château, en petites quantités, avec des producteurs d'à côté dès que c'est possible.",
+      "suite": "Lire notre histoire",
+      "carte": "Carte des producteurs voisins autour de Pont-du-Château",
+      "departement": "Puy-de-Dôme",
+      "legende": "Les producteurs cités sur les fiches des parfums. Carte schématique."
+    },
+    "evenements": {
+      "surtitre": "Mariages, baptêmes, anniversaires, séminaires",
+      "titre": "Un bar à popcorn pour la fête.",
+      "texte": "Boutiques éphémères et cadeaux d'entreprise aussi : Be POP's prépare le popcorn de vos invités, sur devis.",
+      "alt": "Table de fête le soir, bocaux, rubans et bougies",
+      "action": "Demander un devis",
+      "delai": "Réponse sous 48 h"
+    },
+    "pros": {
+      "titre": "Sur le comptoir des pros.",
+      "texte": "Be POP's se vend dans les lieux qui aiment les bonnes choses, et livre en main propre dans un rayon de 30 km autour de Pont-du-Château.",
+      "action": "Vendre Be POP's"
+    },
+    "appel": {
+      "titre1": "Une demande, un événement, une",
+      "titre2": "envie",
+      "texte": "Écrivez-nous : Be POP's revient vers vous sous 48 h avec un devis sur mesure.",
+      "alt": "Ruban de caramel ambré qui coule",
+      "action": "Demander un devis"
+    }
+  },
+  "introuvable": {
+    "titre": "Ce grain-là n'a pas éclaté.",
+    "texte": "La page que vous cherchez n'existe pas, ou plus. Touchez le grain pour le faire éclater, puis repartez vers les parfums.",
+    "retour": "Retour à l'accueil",
+    "parfums": "Voir les parfums",
+    "grain": "Faire éclater le grain"
+  },
+  "np": {
+    "titre1": "Neuf parfums,",
+    "titre2": "quatre tailles.",
+    "intro": "Sucrés, salés, ou un peu des deux : chaque popcorn Be POP's est soufflé à l'air chaud puis enrobé à la main, en petites quantités.",
+    "action": "Composer ma sélection",
+    "info": "Prix affichés : de 4,00 € à 4,50 €",
+    "alt": "Sachets kraft Be POP's alignés du plus petit au plus grand",
+    "catalogue": {
+      "titre": "Choisissez, on prépare.",
+      "texte": "Ajoutez vos parfums et vos tailles : la sélection part en demande de commande, Be POP's vous répond avec le prix exact et la date de livraison."
+    },
+    "nouveautes": "Nouveautés",
+    "altFiche": "Sachet Be POP's",
+    "composition": "Ingrédients et allergènes",
+    "ingredients": "Ingrédients :",
+    "allergenes": "Allergènes :",
+    "ingredientsAVenir": "La liste sera publiée à la sortie du parfum.",
+    "allergenesSurDemande": "Informations sur les allergènes disponibles sur demande.",
+    "prevenir": "Me prévenir à la sortie",
+    "prevenirMessage": "Merci de me prévenir à la sortie du parfum",
+    "taille": "Taille du sachet",
+    "ajouter": "Ajouter",
+    "note": "Tailles : S ≈ 0,5 L, M ≈ 1 L, L ≈ 2,5 L, XL ≈ 5 L. Le prix affiché est celui de la fiche ; le prix de chaque taille est confirmé avec la commande.",
+    "bientot": {
+      "titre": "Aujourd'hui en main propre, bientôt partout en France.",
+      "b1t": "30 km",
+      "b1": "Livraison en main propre autour de Pont-du-Château.",
+      "b2t": "3 à 5 jours ouvrés",
+      "b2": "Après validation de la commande.",
+      "b3t": "Bientôt",
+      "b3": "La vente en ligne aux particuliers et la livraison dans toute la France."
+    },
+    "fin": {
+      "titre": "Un événement en vue ? Le popcorn s'invite à la fête.",
+      "action": "Voir les formules événements"
+    },
+    "selection": {
+      "vide": "Votre sélection est vide : ajoutez un parfum depuis le catalogue.",
+      "note": "Rien n'est payé ici : la sélection part en demande, et Be POP's vous répond avec le prix et la date.",
+      "envoyer": "Envoyer ma demande",
+      "retirer": "Retirer",
+      "ajoute": "ajouté à votre sélection"
+    },
+    "ajouterAria": "Ajouter à ma sélection :"
+  },
+  "ev": {
+    "surtitre": "Mariages, baptêmes, anniversaires, séminaires",
+    "titre1": "Le popcorn",
+    "titre2": "de vos invités.",
+    "intro": "Un bar à popcorn où chacun se sert, de petits paquets pour repartir avec, ou du vrac pour les buffets : Be POP's prépare tout, sur devis.",
+    "action": "Demander un devis",
+    "info": "Réponse sous 48 h, devis sur mesure",
+    "alt": "Longue table de réception au soleil couchant, guirlande lumineuse",
+    "occasions": {
+      "titre": "Pour toutes les fêtes, et pour le bureau aussi.",
+      "alt": "Pause café d'un séminaire, tasses et carafe"
+    },
+    "formules": {
+      "titre": "Trois façons de servir.",
+      "bar": "Bar à popcorn",
+      "barTexte": "Des bocaux, des pelles, et vos invités se servent : le classique des mariages.",
+      "paquets": "Petits paquets",
+      "paquetsTexte": "Un sachet par invité, personnalisé ou non, à poser sur la table ou à offrir au départ.",
+      "vrac": "Vrac",
+      "vracTexte": "De grands conditionnements pour les buffets, les pauses de séminaire et les boutiques éphémères."
+    },
+    "etapes": {
+      "titre": "Comment ça se passe.",
+      "e1": "Votre demande",
+      "e1Texte": "Le formulaire ci-dessous ou un appel : l'occasion, la date, le nombre d'invités, vos parfums.",
+      "e2": "Le devis sous 48 h",
+      "e2Texte": "Be POP's revient vers vous avec un devis sur mesure.",
+      "e3": "La livraison en main propre",
+      "e3Texte": "Au moins 48 h à l'avance, créneau convenu ensemble. Jusqu'à 50 km pour les commandes de plus de 200 €."
+    },
+    "devis": {
+      "titre": "Votre devis, en deux minutes.",
+      "texte": "Plus vous en dites, plus le devis est juste. Tapez un prénom ou un nom pour voir l'étiquette.",
+      "etiquetteDefaut": "Léa & Tom · 14 juin",
+      "etiquetteNote": "Aperçu illustratif : la personnalisation exacte se décide avec Be POP's.",
+      "occasion": "Occasion",
+      "date": "Date de l'événement",
+      "invites": "Nombre d'invités",
+      "format": "Format",
+      "formatConseil": "Je ne sais pas encore : conseillez-moi",
+      "parfums": "Parfums souhaités",
+      "etiquette": "Texte de l'étiquette (facultatif)",
+      "nom": "Nom et prénom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "message": "Votre message",
+      "donnees": "Vos coordonnées servent seulement à vous répondre et à préparer le devis.",
+      "envoyer": "Envoyer ma demande de devis"
+    },
+    "fin": {
+      "titre": "Une question avant de vous lancer ?"
+    }
+  },
+  "pro": {
+    "titre1": "Be POP's",
+    "titre2": "sur votre comptoir.",
+    "intro": "Épiceries fines, coffee shops, hôtels et maisons d'hôtes, bureaux : un popcorn fait main, à vendre ou à offrir, livré par l'atelier lui-même.",
+    "action": "Devenir revendeur",
+    "info": "Livraison en main propre dans un rayon de 30 km",
+    "legende": "autour de l'atelier de Pont-du-Château",
+    "pourQui": {
+      "titre": "Pour les lieux qui aiment les bonnes choses.",
+      "epicerie": "Épiceries fines",
+      "epicerieTexte": "Des sachets kraft qui se voient en rayon, du S au XL.",
+      "epicerieAlt": "Comptoir en bois d'une épicerie fine, bocaux et paniers",
+      "cafe": "Coffee shops",
+      "cafeTexte": "Un petit sachet à côté du café, ou une coupelle sur le comptoir.",
+      "cafeAlt": "Comptoir de café, cappuccino et petite coupelle",
+      "hotel": "Hôtels et maisons d'hôtes",
+      "hotelTexte": "Une attention d'accueil dans la chambre ou au salon.",
+      "hotelAlt": "Plateau d'accueil sur un lit fait, carafe et verres",
+      "autre1": "Boutiques spécialisées",
+      "autre1Texte": "Le popcorn gourmet à côté des produits du terroir.",
+      "autre2": "Agences événementielles",
+      "autre2Texte": "Bar à popcorn, paquets et vrac pour vos clients.",
+      "autre3": "Bureaux",
+      "autre3Texte": "Pour les pauses, les séminaires et les cadeaux d'équipe."
+    },
+    "livre": {
+      "titre": "Ce que l'atelier vous livre.",
+      "texte": "Les parfums de la gamme, dans le format qui va à votre lieu. Prix professionnels sur devis.",
+      "l1": "Sachets kraft S, M, L et XL, avec leur fenêtre",
+      "l2": "Grands conditionnements en vrac",
+      "l3": "Les nouveautés dès leur sortie"
+    },
+    "commander": {
+      "titre": "Commander, simplement.",
+      "c1t": "Du lundi au vendredi",
+      "c1": "Vos commandes sont prises toute la semaine.",
+      "c2t": "3 à 5 jours ouvrés",
+      "c2": "Le délai de livraison après validation de la commande.",
+      "c3t": "En main propre",
+      "c3": "Dans un rayon de 30 km autour de Pont-du-Château, par l'atelier."
+    },
+    "form": {
+      "titre": "Devenir revendeur.",
+      "texte": "Dites-nous qui vous êtes : Be POP's revient vers vous sous 48 h avec ses conditions.",
+      "societe": "Société",
+      "siren": "SIREN (facultatif)",
+      "lieu": "Votre lieu",
+      "autreLieu": "Autre",
+      "nom": "Nom et prénom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "message": "Votre message",
+      "donnees": "Vos coordonnées servent seulement à vous répondre.",
+      "envoyer": "Envoyer ma demande"
+    },
+    "fin": {
+      "titre": "Les nouveaux parfums sortent d'abord sur Instagram."
+    }
+  },
+  "hi": {
+    "titre1": "Tout a commencé",
+    "titre2": "par un popcorn",
+    "titre3": "qui croquait.",
+    "intro": "Un voyage, un goût qu'on n'oublie pas, puis beaucoup d'essais à la maison avant le premier sachet.",
+    "action": "Goûter les parfums",
+    "info": "Fait main, en petites quantités, à Pont-du-Château",
+    "atlantique": "Atlantique",
+    "canada": "Canada",
+    "auvergne": "Auvergne",
+    "carte": "Trait du Canada à l'Auvergne",
+    "voyage": {
+      "titre": "Un souvenir de voyage.",
+      "texte": "Au Canada, le fondateur de Be POP's goûte un popcorn artisanal « croquant et qui avait du goût ». De retour en Auvergne, il cherche à retrouver ce croquant, avec des saveurs d'ici.",
+      "texte2": "Il faut de nombreux essais pour y arriver. Be POP's naît de là : un popcorn fait main, enrobé de caramel, de chocolat, de chèvre et de miel des producteurs voisins.",
+      "alt": "Épis de maïs jaunes"
+    },
+    "regles": {
+      "titre": "Les règles de la maison.",
+      "r1": "Chaque recette est testée et goûtée",
+      "r2": "Tout est fait à la main, en petites quantités",
+      "r3": "Pas de production de masse, du maïs à l'emballage",
+      "r4": "Ingrédients naturels, sans conservateurs ni colorants",
+      "r5": "Circuits courts dès que possible"
+    },
+    "grain": {
+      "titre": "Du grain au sachet.",
+      "texte": "Le maïs est soufflé à l'air chaud, sans matière grasse au soufflage, puis enrobé à la main et mis en sachet kraft.",
+      "alt": "Grains de maïs dorés qui coulent d'une pelle en bois"
+    },
+    "fin": {
+      "titre": "Neuf parfums à goûter.",
+      "action": "Voir les parfums"
+    }
+  },
+  "ct": {
+    "titre1": "Une demande,",
+    "titre2": "un événement,",
+    "titre3": "une envie ?",
+    "intro": "Remplissez le formulaire : Be POP's revient vers vous sous 48 h avec un devis sur mesure.",
+    "action": "Écrire ma demande",
+    "alt": "Sachet Be POP's, popcorn caramel et cuillère de caramel",
+    "coordonnees": "Coordonnées",
+    "tel": "Téléphone",
+    "email": "E-mail",
+    "adresse": "Atelier",
+    "form": {
+      "titre": "Votre demande.",
+      "profil": "Vous êtes",
+      "particulier": "Un particulier",
+      "entreprise": "Une entreprise",
+      "societe": "Société",
+      "siren": "SIREN (facultatif)",
+      "sujet": "Votre demande concerne",
+      "sujetCommande": "Une commande",
+      "sujetEvenement": "Un événement",
+      "sujetRevendeur": "Revendre Be POP's",
+      "sujetAutre": "Autre chose",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "message": "Message",
+      "donnees": "Vos coordonnées servent seulement à vous répondre.",
+      "envoyer": "Envoyer"
+    },
+    "infos": {
+      "titre": "Bon à savoir.",
+      "i1t": "Commandes",
+      "i1": "Du lundi au vendredi.",
+      "i2t": "Livraison",
+      "i2": "En main propre, dans un rayon de 30 km autour de Pont-du-Château, sous 3 à 5 jours ouvrés après validation.",
+      "i3t": "Événements",
+      "i3": "Jusqu'à 50 km pour les commandes de plus de 200 €, au moins 48 h à l'avance.",
+      "i4t": "Nouveautés",
+      "i4": "Sur Instagram, @bepops.gourmet."
+    },
+    "info": "Réponse sous 48 h"
+  }
+}

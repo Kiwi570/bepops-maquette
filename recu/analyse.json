@@ -1,0 +1,3930 @@
+{
+  "dossier": "/Users/paul/Downloads/bepops-recu",
+  "date": "2026-12-14T19:34:32.910Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "popcorn-cheddar-paprika-piment.jpg",
+      "ecarter": "popcorn-gourmet-bleu-auvergne.png",
+      "type": "quasi-doublon",
+      "distance": 7,
+      "ressemblance": 0.81
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 1779,
+      "hauteur": 1655,
+      "ratio": "1.07",
+      "ratio_valeur": 1.075,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 488217,
+      "transparence": false,
+      "sujet": {
+        "x": 12.6,
+        "y": 4.6,
+        "l": 74.8,
+        "h": 85.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        46
+      ],
+      "cadrage_css": "49% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 58.5,
+        "bruit": 1.75,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "B-POPS · POPCORN GOURMET",
+        "blocs": 2,
+        "surface": 26.8,
+        "details": [
+          {
+            "texte": "B-POPS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "71f0d4dad8e8e0aa",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-64.jpg",
+      "nom": "logo-64",
+      "drapeau": "logo",
+      "largeur": 64,
+      "hauteur": 64,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1865,
+      "transparence": false,
+      "sujet": {
+        "x": 5.7,
+        "y": 23.1,
+        "l": 76.7,
+        "h": 70,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 70.1,
+        "bruit": 1.66,
+        "compression": 1.7,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2393334f2b52261d",
+      "drapeaux": [
+        "logo",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "be-pop-s.jpg",
+      "nom": "be-pop-s",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 431226,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 11,
+        "l": 94.5,
+        "h": 84.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 51.8,
+        "bruit": 1.32,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "POPCORN GOURMET · bepops.fr · bepops.fr · BEL · POPCORN GOURMET · bepops.fr · POPCORN GOURMET · bepops.fr",
+        "blocs": 8,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BEL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "c0d3cb8b030b5e70",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "popcorn-caramel-beurre-sale.jpg",
+      "nom": "popcorn-caramel-beurre-sale",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 307919,
+      "transparence": false,
+      "sujet": {
+        "x": 22,
+        "y": 23.5,
+        "l": 52.9,
+        "h": 53.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 38.1,
+        "bruit": 1.05,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "* BE POPS · POPCORN GOURMET · bepops fr",
+        "blocs": 3,
+        "surface": 0.6,
+        "details": [
+          {
+            "texte": "* BE POPS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "ffee0f0f0f6e346f",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "popcorn-nature-artisanal-gourmet.jpg",
+      "nom": "popcorn-nature-artisanal-gourmet",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 350859,
+      "transparence": false,
+      "sujet": {
+        "x": 9.9,
+        "y": 23.7,
+        "l": 69.3,
+        "h": 70.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        }
+      ],
+      "qualite": {
+        "nettete": 38.9,
+        "bruit": 1.29,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "BEPOPs · POPCORN GOURMET · bepops.fr",
+        "blocs": 3,
+        "surface": 0.5,
+        "details": [
+          {
+            "texte": "BEPOPs",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "fdaf8f0f0f0d3133",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "chez-nous-chaque-popcorn.jpg",
+      "nom": "chez-nous-chaque-popcorn",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 66875,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 29.4,
+        "l": 35.3,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        47
+      ],
+      "cadrage_css": "46% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 1.9,
+        "bruit": 0.1,
+        "compression": 3.37,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1818a1a3f4f1f9ef",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "be-pop-s-2.jpg",
+      "nom": "be-pop-s-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 921,
+      "ratio": "2.17",
+      "ratio_valeur": 2.172,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 333195,
+      "transparence": false,
+      "sujet": {
+        "x": 4.9,
+        "y": 0.3,
+        "l": 91,
+        "h": 79.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 64,
+        "bruit": 1.12,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "POPCORN GOURMET · POPCORN GOURMET · bepops.fr · POPCORN GOURMET · bepops.fr",
+        "blocs": 5,
+        "surface": 0.7,
+        "details": [
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "c1c9c9092929a9a9",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "popcorn-chocolat-noir-fleur.png",
+      "nom": "popcorn-chocolat-noir-fleur",
+      "drapeau": "produit",
+      "largeur": 1243,
+      "hauteur": 1251,
+      "ratio": "1:1",
+      "ratio_valeur": 0.994,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1655040,
+      "transparence": true,
+      "sujet": {
+        "x": 7.6,
+        "y": 13.2,
+        "l": 85.6,
+        "h": 86,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 22.8,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "POPCORN GOURMET · bepops.fr",
+        "blocs": 2,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "8f8f0f8f4f6d3933",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "popcorn-cheddar-paprika-piment.jpg",
+      "nom": "popcorn-cheddar-paprika-piment",
+      "drapeau": "produit",
+      "largeur": 1239,
+      "hauteur": 1243,
+      "ratio": "1:1",
+      "ratio_valeur": 0.997,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 260119,
+      "transparence": false,
+      "sujet": {
+        "x": 19.5,
+        "y": 7.9,
+        "l": 63.9,
+        "h": 68.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        42
+      ],
+      "cadrage_css": "51% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 21,
+        "bruit": 0.51,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "POPCORN GOUIRMET · bepops fr",
+        "blocs": 2,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "POPCORN GOUIRMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "0f0f0f0f0f4f2d30",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "popcorn-vanille-bourbon-artisanal.png",
+      "nom": "popcorn-vanille-bourbon-artisanal",
+      "drapeau": "produit",
+      "largeur": 1238,
+      "hauteur": 1241,
+      "ratio": "1:1",
+      "ratio_valeur": 0.998,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1626866,
+      "transparence": true,
+      "sujet": {
+        "x": 7.7,
+        "y": 53.3,
+        "l": 60.8,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        64
+      ],
+      "cadrage_css": "44% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 22.7,
+        "bruit": 0.42,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "B=POPS · POPCORN GOURMET · bepops.fr",
+        "blocs": 3,
+        "surface": 1.1,
+        "details": [
+          {
+            "texte": "B=POPS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "8e8f0f0f170d095b",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "popcorn-chocolat-lait-artisanal.png",
+      "nom": "popcorn-chocolat-lait-artisanal",
+      "drapeau": "produit",
+      "largeur": 1232,
+      "hauteur": 1226,
+      "ratio": "1:1",
+      "ratio_valeur": 1.005,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1693004,
+      "transparence": true,
+      "sujet": {
+        "x": 21.3,
+        "y": 7.7,
+        "l": 78.7,
+        "h": 84.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        45
+      ],
+      "cadrage_css": "56% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.46,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "POPCORN GOURMET",
+        "blocs": 1,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8f0f0f0f0f4d2d33",
+      "drapeaux": [
+        "produit",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "popcorn-gourmet-curry.png",
+      "nom": "popcorn-gourmet-curry",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1881699,
+      "transparence": false,
+      "sujet": {
+        "x": 19,
+        "y": 9.3,
+        "l": 62.2,
+        "h": 66.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        41
+      ],
+      "cadrage_css": "50% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 70.7,
+        "bruit": 2.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "BePOPS · POPCORN GOURMET · bepops.fr",
+        "blocs": 3,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "BePOPS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "8f0f0f0f0f0d2d32",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "be-pop-s-3.png",
+      "nom": "be-pop-s-3",
+      "drapeau": "autre",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 2030555,
+      "transparence": true,
+      "sujet": {
+        "x": 20.6,
+        "y": 14.7,
+        "l": 44.1,
+        "h": 61.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        44
+      ],
+      "cadrage_css": "43% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 80.1,
+        "bruit": 0.69,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "MADE IN · AUVERGNE",
+        "blocs": 2,
+        "surface": 24.2,
+        "details": [
+          {
+            "texte": "MADE IN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AUVERGNE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0f3b314969cd0f0f",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "popcorn-gourmet-bleu-auvergne.png",
+      "nom": "popcorn-gourmet-bleu-auvergne",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1818304,
+      "transparence": false,
+      "sujet": {
+        "x": 21.7,
+        "y": 6.6,
+        "l": 77.4,
+        "h": 76.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        42
+      ],
+      "cadrage_css": "55% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 63.4,
+        "bruit": 1.93,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "BePOPS · POPCORN GOURMET · bepepsfit",
+        "blocs": 3,
+        "surface": 0.9,
+        "details": [
+          {
+            "texte": "BePOPS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepepsfit",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8f0f0f0f1f0f0f33",
+      "doublon_de": {
+        "fichier": "popcorn-cheddar-paprika-piment.jpg",
+        "type": "quasi-doublon",
+        "distance": 7,
+        "ressemblance": 0.81
+      },
+      "drapeaux": [
+        "produit",
+        "petite",
+        "filigrane ou marque",
+        "quasi-doublon de popcorn-cheddar-paprika-piment.jpg"
+      ]
+    },
+    {
+      "fichier": "be-pop-s-4.jpg",
+      "nom": "be-pop-s-4",
+      "drapeau": "autre",
+      "largeur": 720,
+      "hauteur": 1280,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 187431,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 28.6,
+        "l": 100,
+        "h": 64.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        59
+      ],
+      "cadrage_css": "47% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 37.1,
+        "bruit": 1.1,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "880107034141030f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "tous-articles.jpg",
+      "nom": "tous-articles",
+      "drapeau": "produit",
+      "largeur": 853,
+      "hauteur": 773,
+      "ratio": "1.1",
+      "ratio_valeur": 1.103,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 963155,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 20.6,
+        "l": 47.1,
+        "h": 57.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 26.6,
+        "bruit": 1.56,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "853 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d000021018224429",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "popcorn-chevre-miel-artisanal.jpg",
+      "nom": "popcorn-chevre-miel-artisanal",
+      "drapeau": "produit",
+      "largeur": 599,
+      "hauteur": 921,
+      "ratio": "2:3",
+      "ratio_valeur": 0.65,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 87716,
+      "transparence": false,
+      "sujet": {
+        "x": 5.1,
+        "y": 23.7,
+        "l": 74.4,
+        "h": 61.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 54.6,
+        "bruit": 0.44,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "599 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fe8f8f870f66356b",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "histoire-be-pop-s.jpg",
+      "nom": "histoire-be-pop-s",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 302036,
+      "transparence": false,
+      "sujet": {
+        "x": 22,
+        "y": 32.1,
+        "l": 62.5,
+        "h": 36.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        41
+      ],
+      "cadrage_css": "53% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 17.7,
+        "bruit": 0.24,
+        "compression": 1.97,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "6ddad2e8c8d4ccc8",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "production-locale-artisanale.png",
+      "nom": "production-locale-artisanale",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3692015,
+      "transparence": true,
+      "sujet": {
+        "x": 15.2,
+        "y": 10.8,
+        "l": 53.9,
+        "h": 75.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        44
+      ],
+      "cadrage_css": "43% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 16.7,
+        "bruit": 0.55,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "90382c0e278787cf",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "tous-mais-avant-tout.png",
+      "nom": "tous-mais-avant-tout",
+      "drapeau": "autre",
+      "largeur": 1536,
+      "hauteur": 1024,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3350605,
+      "transparence": false,
+      "sujet": {
+        "x": 10.9,
+        "y": 4.2,
+        "l": 78.2,
+        "h": 84.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        44
+      ],
+      "cadrage_css": "49% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 48.8,
+        "bruit": 2.3,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "60c080918892c48d",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "accompagner-evenements-importants.png",
+      "nom": "accompagner-evenements-importants",
+      "drapeau": "autre",
+      "largeur": 1536,
+      "hauteur": 1024,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 2760957,
+      "transparence": false,
+      "sujet": {
+        "x": 23.6,
+        "y": 46.7,
+        "l": 43,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        60
+      ],
+      "cadrage_css": "47% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 43.8,
+        "bruit": 1.38,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9e82a04e869c9e9f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "tous-mais-avant-tout-2.jpg",
+      "nom": "tous-mais-avant-tout-2",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 853,
+      "ratio": "3:2",
+      "ratio_valeur": 1.501,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 237254,
+      "transparence": false,
+      "sujet": {
+        "x": 28,
+        "y": 25.5,
+        "l": 67.1,
+        "h": 74.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        57
+      ],
+      "cadrage_css": "46% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 10.4,
+        "bruit": 0.76,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8182909c587878f9",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie.webp",
+      "nom": "demande-evenement-envie",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11638,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 23.5,
+        "l": 70.6,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        54
+      ],
+      "cadrage_css": "47% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 40.8,
+        "bruit": 0.13,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "aston R · caniparc · Rue de Paris · Romainville · Les Lilas · de Paris · Av. de Verdun",
+        "blocs": 7,
+        "surface": 15.2,
+        "details": [
+          {
+            "texte": "aston R",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "caniparc",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Paris",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Romainville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les Lilas",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de Paris",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. de Verdun",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "30080c8b932c62c9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-2.webp",
+      "nom": "demande-evenement-envie-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 14780,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 4.4,
+        "l": 42.6,
+        "h": 82.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        46
+      ],
+      "cadrage_css": "49% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 0.18,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "9E ARR. · Rue de Châteaudun · Rue La Fayette · OPÉRA · Av. de l'Opéra · Rue de Richelieu · PALAIS-ROYAL · 2E ARR. · Rue Étienn · Rue R",
+        "blocs": 10,
+        "surface": 23.9,
+        "details": [
+          {
+            "texte": "9E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Châteaudun",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue La Fayette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "OPÉRA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. de l'Opéra",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Richelieu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PALAIS-ROYAL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Étienn",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue R",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "99b94e7048595256",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-3.webp",
+      "nom": "demande-evenement-envie-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13938,
+      "transparence": false,
+      "sujet": {
+        "x": 21.4,
+        "y": 42.2,
+        "l": 28.8,
+        "h": 37.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        52
+      ],
+      "cadrage_css": "42% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 45.2,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "T: Simon Bolivar · Ia Villette · Rue de Belleville · Parc de · Belleville · BELLEVILLE · Belleville · Rue Oberkampf",
+        "blocs": 8,
+        "surface": 24.1,
+        "details": [
+          {
+            "texte": "T: Simon Bolivar",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ia Villette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Belleville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parc de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Belleville",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BELLEVILLE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Belleville",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Rue Oberkampf",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "58209989241c1228",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-4.webp",
+      "nom": "demande-evenement-envie-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15520,
+      "transparence": false,
+      "sujet": {
+        "x": 66.9,
+        "y": 3.1,
+        "l": 32.7,
+        "h": 38.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        75,
+        32
+      ],
+      "cadrage_css": "75% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 40.9,
+        "bruit": 0.27,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "NE-SAINT-DENIS · PARIS · Bd Davout · Rue des Pyrénées · Rue de Bagnolet · CHARONNE · Bd Da",
+        "blocs": 7,
+        "surface": 21.2,
+        "details": [
+          {
+            "texte": "NE-SAINT-DENIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Davout",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue des Pyrénées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Bagnolet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHARONNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Da",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e0c0d4d659aa0d81",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-5.webp",
+      "nom": "demande-evenement-envie-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 16166,
+      "transparence": false,
+      "sujet": {
+        "x": 36,
+        "y": 14.7,
+        "l": 52.4,
+        "h": 64.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        44
+      ],
+      "cadrage_css": "62% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 39.8,
+        "bruit": 0.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "10E ARR. · Bd de Magenta · HOPITAL · SAINT-LOUIS · CANAL ST · MARTIN · PORTE · SAINT-MARTIN · Ave Parmentier · Saumur",
+        "blocs": 10,
+        "surface": 20.4,
+        "details": [
+          {
+            "texte": "10E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de Magenta",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HOPITAL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-LOUIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CANAL ST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MARTIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PORTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-MARTIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ave Parmentier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saumur",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5367a301218e8ed1",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-6.webp",
+      "nom": "demande-evenement-envie-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15458,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 0,
+        "l": 42.6,
+        "h": 79.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        33
+      ],
+      "cadrage_css": "40% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 45.7,
+        "bruit": 0.2,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Parc · départemental · Jean-Moulin - · Les Guilands · Rue Hoche · Av. de la Résistance · Bd Chanzy · Rue de Paris · Rue Marceau · Rue Robespierre · SEIl · VAL",
+        "blocs": 12,
+        "surface": 23.2,
+        "details": [
+          {
+            "texte": "Parc",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "départemental",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jean-Moulin -",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les Guilands",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Hoche",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. de la Résistance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Chanzy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Paris",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Marceau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Robespierre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEIl",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VAL",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1918488cc4183010",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-7.webp",
+      "nom": "demande-evenement-envie-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15500,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 2.9,
+        "l": 55.9,
+        "h": 86.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        28,
+        47
+      ],
+      "cadrage_css": "28% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 40.4,
+        "bruit": 0.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LA CHAPELLE · FLA · ue Doudeauville · Rue Marx Dormoy · Av. dr · Bd de la Chapelle · Rue La Fayette",
+        "blocs": 7,
+        "surface": 15.4,
+        "details": [
+          {
+            "texte": "LA CHAPELLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FLA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ue Doudeauville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Marx Dormoy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. dr",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de la Chapelle",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue La Fayette",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "26ba125434e8dd99",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-8.webp",
+      "nom": "demande-evenement-envie-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18124,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 4.4,
+        "l": 57.4,
+        "h": 83.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        46
+      ],
+      "cadrage_css": "40% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 44.4,
+        "bruit": 0.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "La Villette · ANDRES · VILLETTE · Flandre · Quai de l'Oise · Av. Jean Jaurès · 19E ARR. · Parc des · Buttes-Chaumont · AMÉRIQU · Rue de M",
+        "blocs": 11,
+        "surface": 23.4,
+        "details": [
+          {
+            "texte": "La Villette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ANDRES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VILLETTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Flandre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Quai de l'Oise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Jean Jaurès",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "19E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parc des",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Buttes-Chaumont",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMÉRIQU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de M",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e1cc90e072a2490c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-9.webp",
+      "nom": "demande-evenement-envie-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 17844,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 4.4,
+        "l": 27.9,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        31,
+        34
+      ],
+      "cadrage_css": "31% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 45.9,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "de Menimontant · République · Ave Parmentier · 11E · de la Roquette · Av. Philippe Auguste · Bd Voltaire",
+        "blocs": 7,
+        "surface": 33.8,
+        "details": [
+          {
+            "texte": "de Menimontant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "République",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ave Parmentier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "11E",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de la Roquette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Philippe Auguste",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Voltaire",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1461283459c5a21a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-10.webp",
+      "nom": "demande-evenement-envie-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 14818,
+      "transparence": false,
+      "sujet": {
+        "x": 22.1,
+        "y": 45.6,
+        "l": 39.7,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        56
+      ],
+      "cadrage_css": "41% 56%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 40.8,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Blvd Périphérique · Av. Jean Lolive · Rue Jules Auffret · Rue Méhul · Le Pré-Saint-Gervais · ouzaïa · RUE",
+        "blocs": 7,
+        "surface": 16.7,
+        "details": [
+          {
+            "texte": "Blvd Périphérique",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Jean Lolive",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Jules Auffret",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Méhul",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le Pré-Saint-Gervais",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ouzaïa",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RUE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c6cb83820696a492",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-11.webp",
+      "nom": "demande-evenement-envie-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 16214,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 8.8,
+        "l": 39.7,
+        "h": 72.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        41
+      ],
+      "cadrage_css": "41% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 44.1,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Bonaparte · Rue de Rivoli · LES HALLES · Bd de · Rue de Seine · Bd Saint-Germain · QUARTIER LATIN",
+        "blocs": 7,
+        "surface": 17.2,
+        "details": [
+          {
+            "texte": "Bonaparte",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Rivoli",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LES HALLES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Seine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Saint-Germain",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QUARTIER LATIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9192b82f04d0186e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-12.webp",
+      "nom": "demande-evenement-envie-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13296,
+      "transparence": false,
+      "sujet": {
+        "x": 0.4,
+        "y": 31.5,
+        "l": 49.6,
+        "h": 46.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        30,
+        47
+      ],
+      "cadrage_css": "30% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 42.1,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "asteur · alliberta · Rue · Floréal · Av. Raspail · Pue Girardot · Bagnolet · Rue Sadi Carnot · Rue Jean Lolive",
+        "blocs": 9,
+        "surface": 28,
+        "details": [
+          {
+            "texte": "asteur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "alliberta",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Floréal",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Raspail",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pue Girardot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bagnolet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Sadi Carnot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Jean Lolive",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9693c39818d4860a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-13.webp",
+      "nom": "demande-evenement-envie-13",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15174,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 0,
+        "l": 79.7,
+        "h": 74.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        40
+      ],
+      "cadrage_css": "55% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        }
+      ],
+      "qualite": {
+        "nettete": 43.1,
+        "bruit": 0.23,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue Damrémor · Rue Her · nano · 18E AF · Rue Custine · MONTMARTRE · Rue Blanche · PIGALLE",
+        "blocs": 8,
+        "surface": 17.3,
+        "details": [
+          {
+            "texte": "Rue Damrémor",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Her",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nano",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "18E AF",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Custine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MONTMARTRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Blanche",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PIGALLE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a3a0e2cc8e4857d4",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-14.webp",
+      "nom": "demande-evenement-envie-14",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18932,
+      "transparence": false,
+      "sujet": {
+        "x": 28.4,
+        "y": 7.8,
+        "l": 67.5,
+        "h": 91.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        46
+      ],
+      "cadrage_css": "55% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 46.1,
+        "bruit": 0.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "SEINE-SAINT-DENIS · PARIS · SEll · Blvd Périphérique · Sérurier · Bd Mortier · Rue Haxo · Rue des Bois · Rue Pelleport",
+        "blocs": 9,
+        "surface": 23.6,
+        "details": [
+          {
+            "texte": "SEINE-SAINT-DENIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEll",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Blvd Périphérique",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Sérurier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Mortier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Haxo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue des Bois",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Pelleport",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "59a9094d64c5a934",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "demande-evenement-envie-15.webp",
+      "nom": "demande-evenement-envie-15",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 16868,
+      "transparence": false,
+      "sujet": {
+        "x": 15.4,
+        "y": 3.9,
+        "l": 61.4,
+        "h": 78,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        39
+      ],
+      "cadrage_css": "42% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue Beaubour, · ENFANTS-ROUGES · LE MARAIS · Rue Vieille du Temple · Rue de Turenne · Rue de Rivoli · Place des · Vosges · Bd Volta · irdon",
+        "blocs": 10,
+        "surface": 31,
+        "details": [
+          {
+            "texte": "Rue Beaubour,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENFANTS-ROUGES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE MARAIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Vieille du Temple",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Turenne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Rivoli",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Place des",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vosges",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Volta",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "irdon",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "526c151426d2b45b",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "popcorn-caramel-beurre-sale-2.jpg",
+      "nom": "popcorn-caramel-beurre-sale-2",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 279994,
+      "transparence": false,
+      "sujet": {
+        "x": 14.5,
+        "y": 28.8,
+        "l": 58.6,
+        "h": 53.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        55
+      ],
+      "cadrage_css": "44% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 22.7,
+        "bruit": 0.73,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "BEPOr · POPCORN GOURMET · bepops.fr",
+        "blocs": 3,
+        "surface": 0.3,
+        "details": [
+          {
+            "texte": "BEPOr",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "fffbce0f0e25316e",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "popcorn-nature-artisanal-gourmet-2.jpg",
+      "nom": "popcorn-nature-artisanal-gourmet-2",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 296295,
+      "transparence": false,
+      "sujet": {
+        "x": 9.5,
+        "y": 34.9,
+        "l": 61.8,
+        "h": 60.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        62
+      ],
+      "cadrage_css": "44% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.82,
+        "compression": 0.87,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "POPCORN GOURMET · bepops.fi",
+        "blocs": 2,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "POPCORN GOURMET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bepops.fi",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "fffbce0e0e0d397e",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "popcorn-nature-artisanal-gourmet-3.jpg",
+      "nom": "popcorn-nature-artisanal-gourmet-3",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 270368,
+      "transparence": false,
+      "sujet": {
+        "x": 15.2,
+        "y": 45.1,
+        "l": 54.3,
+        "h": 41.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        63
+      ],
+      "cadrage_css": "43% 63%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.68,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "bepops.f",
+        "blocs": 1,
+        "surface": 0,
+        "details": [
+          {
+            "texte": "bepops.f",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "ffffff0f2e2d39e7",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "popcorn-nature-artisanal-gourmet-4.jpg",
+      "nom": "popcorn-nature-artisanal-gourmet-4",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 257261,
+      "transparence": false,
+      "sujet": {
+        "x": 7.2,
+        "y": 39.7,
+        "l": 60.2,
+        "h": 50.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        64
+      ],
+      "cadrage_css": "41% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 0.62,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "PORCOIN COUKYH · bepops.fr",
+        "blocs": 2,
+        "surface": 0.1,
+        "details": [
+          {
+            "texte": "PORCOIN COUKYH",
+            "niveau": "marque"
+          },
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "fefef60e4e6d396e",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "popcorn-caramel-beurre-sale-3.jpg",
+      "nom": "popcorn-caramel-beurre-sale-3",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 271644,
+      "transparence": false,
+      "sujet": {
+        "x": 9.2,
+        "y": 34.6,
+        "l": 58.7,
+        "h": 49.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        58
+      ],
+      "cadrage_css": "41% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 19.2,
+        "bruit": 0.68,
+        "compression": 0.91,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ffff4f0f4e6d35ee",
+      "drapeaux": [
+        "produit",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "popcorn-caramel-beurre-sale-4.jpg",
+      "nom": "popcorn-caramel-beurre-sale-4",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 217293,
+      "transparence": false,
+      "sujet": {
+        "x": 5.5,
+        "y": 38.1,
+        "l": 56.9,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        56
+      ],
+      "cadrage_css": "40% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 13.2,
+        "bruit": 0.46,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "bepops.fr",
+        "blocs": 1,
+        "surface": 0,
+        "details": [
+          {
+            "texte": "bepops.fr",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "feff3e0e4c75337d",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque",
+        "calme haut/droite"
+      ]
+    }
+  ]
+}

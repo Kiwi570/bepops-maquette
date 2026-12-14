@@ -1,0 +1,208 @@
+[
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Be POP's, popcorn gourmet"
+ },
+ {
+  "source": "recu/be-pop-s.jpg",
+  "nom": "gamme",
+  "role": "section-fond",
+  "ratio": "4:3",
+  "mobile": "4:5",
+  "alt": "Les quatre tailles de sachets kraft Be POP's, du S au XL, remplis de popcorn caramel",
+  "beaute": 4,
+  "page": "accueil"
+ },
+ {
+  "source": "recu/be-pop-s-2.jpg",
+  "nom": "gamme-rang",
+  "role": "ouverture",
+  "ratio": "2:1",
+  "mobile": "4:5",
+  "alt": "Sachets Be POP's alignés du plus petit au plus grand",
+  "beaute": 4,
+  "page": "nos-popcorns"
+ },
+ {
+  "source": "recu/popcorn-nature-artisanal-gourmet.jpg",
+  "nom": "parfum-caramel-original",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Caramel L'Original, popcorn caramel et coulure de caramel",
+  "beaute": 3
+ },
+ {
+  "source": "recu/popcorn-caramel-beurre-sale.jpg",
+  "nom": "parfum-caramel-beurre-sale",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Caramel beurre salé, popcorn et caramel",
+  "beaute": 3
+ },
+ {
+  "source": "recu/popcorn-vanille-bourbon-artisanal.png",
+  "nom": "parfum-vanille-bourbon",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Vanille Bourbon, popcorn blanc et gousses de vanille",
+  "beaute": 4
+ },
+ {
+  "source": "recu/popcorn-chocolat-lait-artisanal.png",
+  "nom": "parfum-chocolat-lait",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Chocolat au lait, popcorn enrobé de chocolat",
+  "beaute": 4
+ },
+ {
+  "source": "recu/popcorn-chocolat-noir-fleur.png",
+  "nom": "parfum-chocolat-noir",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Chocolat noir fleur de sel, popcorn au chocolat noir",
+  "beaute": 4
+ },
+ {
+  "source": "recu/popcorn-chevre-miel-artisanal.jpg",
+  "nom": "parfum-chevre-miel",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Chèvre Miel, popcorn doré et pot de miel",
+  "beaute": 3
+ },
+ {
+  "source": "recu/popcorn-cheddar-paprika-piment.jpg",
+  "nom": "parfum-cheddar",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Cheddar Paprika et Piment de Cayenne, popcorn orangé et cheddar",
+  "beaute": 4
+ },
+ {
+  "source": "recu/popcorn-gourmet-curry.png",
+  "nom": "parfum-curry",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Curry, popcorn jaune et pot d'épices",
+  "beaute": 3
+ },
+ {
+  "source": "recu/popcorn-gourmet-bleu-auvergne.png",
+  "nom": "parfum-bleu",
+  "role": "produit",
+  "ratio": "4:5",
+  "alt": "Sachet Bleu d'Auvergne, popcorn et morceau de fromage bleu",
+  "beaute": 3
+ },
+ {
+  "source": "recu/tous-mais-avant-tout-2.jpg",
+  "nom": "epis",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Épis de maïs jaunes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/popcorn-caramel-beurre-sale-3.jpg",
+  "nom": "contact-sachet",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "alt": "Sachet Be POP's, popcorn caramel et cuillère de caramel",
+  "beaute": 3,
+  "page": "contact"
+ },
+ {
+  "source": "recu/grok/evenements-ouverture.jpg",
+  "nom": "grok/evenements-ouverture",
+  "role": "ouverture",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "evenements",
+  "emplacement": "Événements · ouverture, à droite du titre",
+  "priorite": "Indispensable",
+  "scene": "a long outdoor reception table at golden hour, white linen tablecloth, eucalyptus garland, small vases of wild flowers, empty glass jars with wooden scoops, warm string lights above, guests only as soft out-of-focus silhouettes far in the background",
+  "alt": "Longue table de réception au soleil couchant, guirlande lumineuse",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/fete.jpg",
+  "nom": "grok/fete",
+  "role": "section-fond",
+  "page": "accueil",
+  "emplacement": "Accueil · bande Événements, photo à gauche",
+  "priorite": "Indispensable",
+  "scene": "a festive dessert table at an evening party, candles, glass jars with wooden scoops, satin ribbons, a few paper confetti on the tablecloth, warm bokeh lights in the background, nobody in the frame",
+  "alt": "Table de fête le soir, bocaux, rubans et bougies",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/seminaire.jpg",
+  "nom": "grok/seminaire",
+  "role": "carte-service",
+  "page": "evenements",
+  "emplacement": "Événements · carte Séminaires et entreprises",
+  "priorite": "Conseillée",
+  "alt": "Pause café d'un séminaire, tasses et carafe",
+  "beaute": 4,
+  "consigne_scene": "Eye-level photograph of a bright coffee break table in a modern meeting room, ceramic cups, a glass carafe of water, small empty ceramic bowls, chairs pushed in, large window with soft daylight, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/pros-epicerie.jpg",
+  "nom": "grok/pros-epicerie",
+  "role": "carte-service",
+  "page": "professionnels",
+  "emplacement": "Professionnels · carte Épiceries fines",
+  "priorite": "Indispensable",
+  "alt": "Comptoir en bois d'une épicerie fine, bocaux et paniers",
+  "beaute": 4,
+  "consigne_scene": "Eye-level photograph of the light oak counter of a small fine-food grocery, wicker baskets, unlabeled glass jars of honey and jam on shelves softly blurred, a brass scale, warm afternoon light, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/pros-cafe.jpg",
+  "nom": "grok/pros-cafe",
+  "role": "carte-service",
+  "page": "professionnels",
+  "emplacement": "Professionnels · carte Coffee shops",
+  "priorite": "Indispensable",
+  "alt": "Comptoir de café, cappuccino et petite coupelle",
+  "beaute": 4,
+  "consigne_scene": "Eye-level photograph of a coffee shop counter in morning light, a cappuccino in a ceramic cup and a small empty ceramic bowl on the wooden counter, espresso machine softly blurred behind, plants, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/pros-hotel.jpg",
+  "nom": "grok/pros-hotel",
+  "role": "carte-service",
+  "page": "professionnels",
+  "emplacement": "Professionnels · carte Hôtels et maisons d'hôtes",
+  "priorite": "Indispensable",
+  "alt": "Plateau d'accueil sur un lit fait, carafe et verres",
+  "beaute": 4,
+  "consigne_scene": "Eye-level photograph of a welcome tray on a neatly made bed with white linen, a glass carafe, two glasses, a folded linen napkin and a small empty ceramic bowl, soft daylight through sheer curtains, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/grains.jpg",
+  "nom": "grok/grains",
+  "role": "section-fond",
+  "page": "notre-histoire",
+  "emplacement": "Notre histoire · section Du grain au sachet",
+  "priorite": "Indispensable",
+  "scene": "macro of dried golden corn kernels pouring from a light wooden scoop onto natural linen, warm side light, shallow depth of field, lots of calm empty linen on one side",
+  "alt": "Grains de maïs dorés qui coulent d'une pelle en bois",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/caramel.jpg",
+  "nom": "grok/caramel",
+  "role": "section-fond",
+  "page": "accueil",
+  "zone_texte": "gauche",
+  "emplacement": "Accueil · grand appel final, fond",
+  "priorite": "Indispensable",
+  "scene": "macro of a glossy ribbon of amber caramel slowly falling and folding on itself, deep dark chocolate brown background, warm highlights, the caramel on the right third, wide calm dark space on the left",
+  "alt": "Ruban de caramel ambré qui coule sur fond chocolat",
+  "beaute": 4
+ }
+]

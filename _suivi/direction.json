@@ -1,0 +1,46 @@
+{
+  "client": "Be POP's",
+  "nom": "Le pop",
+  "ambiance": "warm, joyful, gourmet",
+  "palette": "warm butter cream, dark chocolate brown, caramel amber, kraft paper beige",
+  "lumiere": "soft warm side light, golden hour glow, gentle shadows",
+  "matieres": "kraft paper, linen, light oak wood, glass jars, caramel amber",
+  "saison": "any season, cosy and festive",
+  "lieu": "a cosy, warm, natural-light setting",
+  "sujet": "a warm gourmet still life",
+  "lieux_reels": [
+    "Pont-du-Château",
+    "Pont du Château",
+    "Auvergne",
+    "Puy-de-Dôme",
+    "Olby",
+    "Moissat",
+    "Canada",
+    "Clermont-Ferrand",
+    "France",
+    "Cournon-d'Auvergne",
+    "Guérande"
+  ],
+  "lieu_du_client": [],
+  "polices": {
+    "titres": "Bricolage Grotesque",
+    "texte": "Karla"
+  },
+  "couleurs": {
+    "creme": "#FFF3DC",
+    "chocolat": "#1E1410",
+    "kraft": "#E9D3B0",
+    "caramel": "#B5531A",
+    "dore": "#F2B33D"
+  },
+  "titres": "mot-marque-parfois",
+  "moment": {
+    "nom": "Le pop",
+    "famille": "le geste",
+    "forme": "répond à la main, sur place",
+    "place": "dans l'ouverture",
+    "phrase": "Le visiteur maintient le bouton d'air chaud : les grains de maïs sautent, chauffent et éclatent un à un en popcorn qui remplit l'écran. Il comprend comment Be POP's travaille : soufflé à l'air chaud, sans matière grasse au soufflage, maïs sans OGM d'origine France, fait main. Il peut ensuite choisir parmi les neuf parfums, de 4,00 à 4,50 €.",
+    "remplace": "le bloc des engagements"
+  },
+  "ambiance_fr": "gourmand, joyeux, lumineux : crème beurre, chocolat noir et caramel, le kraft des sachets"
+}

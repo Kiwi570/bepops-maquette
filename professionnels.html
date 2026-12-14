@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Professionnels : vendez Be POP&#39;s · Be POP&#39;s</title>
+<meta name="description" content="Épiceries fines, coffee shops, hôtels, maisons d&#39;hôtes, bureaux : Be POP&#39;s livre en main propre autour de Pont-du-Château.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bepops-maquette.vercel.app/professionnels">
+<style>:root{--fond:#FFF3DC;--texte:#1E1410;--voile-fond:#1E1410;--ouverture-fond:#1E1410;--menu-fond:#1E1410}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E1410">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Be POP&#39;s">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Professionnels : vendez Be POP&#39;s · Be POP&#39;s">
+<meta property="og:description" content="Épiceries fines, coffee shops, hôtels, maisons d&#39;hôtes, bureaux : Be POP&#39;s livre en main propre autour de Pont-du-Château.">
+<meta property="og:url" content="https://bepops-maquette.vercel.app/professionnels">
+<meta property="og:image" content="https://bepops-maquette.vercel.app/assets/partage/professionnels-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Comptoir d&#39;épicerie fine">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="72"></span><span data-voile-libelle>Professionnels</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="298" data-ouverture-objet>
+  <span class="ouverture-grains" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="ouverture-nom">Be POP&#39;s</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Popcorn gourmet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Be POP&#39;s" data-libelle="Accueil">
+      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="40"><span>Be POP&#39;s</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels" aria-current="page">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/nos-popcorns" class="menu-lien" data-libelle="Nos popcorns">Nos popcorns</a></li><li style="--i:2"><a href="/evenements" class="menu-lien" data-libelle="Événements">Événements</a></li><li style="--i:3"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels" aria-current="page">Professionnels</a></li><li style="--i:4"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33631711630">Appeler 06 31 71 16 30</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="pro-tete fond-kraft" id="debut" aria-labelledby="pro-titre">
+  <div class="conteneur pro-tete-grille">
+    <div>
+      <h1 id="pro-titre" data-titre-ouverture><span class="ligne"><span>Be POP&#39;s</span></span> <span class="ligne"><span>sur votre comptoir.</span></span></h1>
+      <p class="pro-intro">Épiceries fines, coffee shops, hôtels et maisons d&#39;hôtes, bureaux : un popcorn fait main, à vendre ou à offrir, livré par l&#39;atelier lui-même.</p>
+      <p class="pro-actions"><a class="bouton" href="#revendeur" data-action-principale data-sans-transition>Devenir revendeur</a><span data-info-cle>Livraison en main propre dans un rayon de 30 km</span></p>
+    </div>
+    <figure class="pro-cercle" data-visuel data-iris-centre="disque" data-rayon>
+      <svg viewBox="0 0 400 400" aria-hidden="true" data-effet="rayon-qui-se-trace">
+        <circle class="cercle-fond" cx="200" cy="200" r="190"/>
+        <circle class="cercle-trait" cx="200" cy="200" r="178" pathLength="100"/>
+        <line class="cercle-rayon" x1="200" y1="200" x2="378" y2="200"/>
+        <circle class="cercle-centre" cx="200" cy="200" r="10"/>
+      </svg>
+      <figcaption><span class="pro-chiffre">30<small>km</small></span><span class="pro-legende">autour de l&#39;atelier de Pont-du-Château</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="pour-qui fond-creme" id="pour-qui" aria-labelledby="pour-qui-titre">
+  <div class="conteneur">
+    <h2 id="pour-qui-titre" data-anime="lignes">Pour les lieux qui aiment les bonnes choses.</h2>
+    <ul class="lieux">
+      <li class="lieu">
+        <figure class="media lieu-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/pros-epicerie-1168.webp" srcset="/assets/images/grok/pros-epicerie-480.webp 480w, /assets/images/grok/pros-epicerie-640.webp 640w, /assets/images/grok/pros-epicerie-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Comptoir en bois d&#39;une épicerie fine, bocaux et paniers" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Épiceries fines</h3>
+        <p>Des sachets kraft qui se voient en rayon, du S au XL.</p>
+      </li><li class="lieu">
+        <figure class="media lieu-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/pros-cafe-1168.webp" srcset="/assets/images/grok/pros-cafe-480.webp 480w, /assets/images/grok/pros-cafe-640.webp 640w, /assets/images/grok/pros-cafe-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Comptoir de café, cappuccino et petite coupelle" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Coffee shops</h3>
+        <p>Un petit sachet à côté du café, ou une coupelle sur le comptoir.</p>
+      </li><li class="lieu">
+        <figure class="media lieu-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/pros-hotel-1168.webp" srcset="/assets/images/grok/pros-hotel-480.webp 480w, /assets/images/grok/pros-hotel-640.webp 640w, /assets/images/grok/pros-hotel-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Plateau d&#39;accueil sur un lit fait, carafe et verres" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Hôtels et maisons d&#39;hôtes</h3>
+        <p>Une attention d&#39;accueil dans la chambre ou au salon.</p>
+      </li>
+    </ul>
+    <ul class="lieux-autres" data-anime="cascade">
+      <li><strong>Boutiques spécialisées</strong><span>Le popcorn gourmet à côté des produits du terroir.</span></li><li><strong>Agences événementielles</strong><span>Bar à popcorn, paquets et vrac pour vos clients.</span></li><li><strong>Bureaux</strong><span>Pour les pauses, les séminaires et les cadeaux d&#39;équipe.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="livre fond-chocolat" id="formats" aria-labelledby="livre-titre">
+  <div class="conteneur livre-grille">
+    <div>
+      <h2 id="livre-titre" data-anime="lignes">Ce que l&#39;atelier vous livre.</h2>
+      <p data-anime>Les parfums de la gamme, dans le format qui va à votre lieu. Prix professionnels sur devis.</p>
+      <ul class="livre-liste" data-anime="cascade">
+        <li>Sachets kraft S, M, L et XL, avec leur fenêtre</li><li>Grands conditionnements en vrac</li><li>Les nouveautés dès leur sortie</li>
+      </ul>
+    </div>
+    <div class="etagere" data-dessins data-visuel data-effet="comptoir-qui-se-remplit"><svg viewBox="0 0 520 200" aria-hidden="true" class="dessin"><rect x="10" y="168" width="500" height="14" rx="4" class="d-bois"/>
+  <g transform="translate(30 98)"><g class="d-saute" style="--d:0s"><path d="M3.08 0 L35.42 0 L38.5 70 L0 70 Z" class="d-kraft"/><rect x="0" y="25.2" width="38.5" height="14" class="d-bande"/><path d="M19.25 21 l6.16 5.6000000000000005 v11.200000000000001 l-6.16 5.6000000000000005 l-6.16 -5.6000000000000005 v-11.200000000000001 z" class="d-fenetre"/></g></g><g transform="translate(110 82)"><g class="d-saute" style="--d:0.1s"><path d="M3.7840000000000003 0 L43.516000000000005 0 L47.300000000000004 86 L0 86 Z" class="d-kraft"/><rect x="0" y="30.959999999999997" width="47.300000000000004" height="17.2" class="d-bande"/><path d="M23.650000000000002 25.8 l7.5680000000000005 6.88 v13.76 l-7.5680000000000005 6.88 l-7.5680000000000005 -6.88 v-13.76 z" class="d-fenetre"/></g></g><g transform="translate(190 64)"><g class="d-saute" style="--d:0.2s"><path d="M4.5760000000000005 0 L52.624 0 L57.2 104 L0 104 Z" class="d-kraft"/><rect x="0" y="37.44" width="57.2" height="20.8" class="d-bande"/><path d="M28.6 31.2 l9.152000000000001 8.32 v16.64 l-9.152000000000001 8.32 l-9.152000000000001 -8.32 v-16.64 z" class="d-fenetre"/></g></g><g transform="translate(270 44)"><g class="d-saute" style="--d:0.30000000000000004s"><path d="M5.456 0 L62.74400000000001 0 L68.2 124 L0 124 Z" class="d-kraft"/><rect x="0" y="44.64" width="68.2" height="24.8" class="d-bande"/><path d="M34.1 37.199999999999996 l10.912 9.92 v19.84 l-10.912 9.92 l-10.912 -9.92 v-19.84 z" class="d-fenetre"/></g></g><g transform="translate(350 82)"><g class="d-saute" style="--d:0.4s"><path d="M3.7840000000000003 0 L43.516000000000005 0 L47.300000000000004 86 L0 86 Z" class="d-kraft"/><rect x="0" y="30.959999999999997" width="47.300000000000004" height="17.2" class="d-bande"/><path d="M23.650000000000002 25.8 l7.5680000000000005 6.88 v13.76 l-7.5680000000000005 6.88 l-7.5680000000000005 -6.88 v-13.76 z" class="d-fenetre"/></g></g><g transform="translate(430 98)"><g class="d-saute" style="--d:0.5s"><path d="M3.08 0 L35.42 0 L38.5 70 L0 70 Z" class="d-kraft"/><rect x="0" y="25.2" width="38.5" height="14" class="d-bande"/><path d="M19.25 21 l6.16 5.6000000000000005 v11.200000000000001 l-6.16 5.6000000000000005 l-6.16 -5.6000000000000005 v-11.200000000000001 z" class="d-fenetre"/></g></g></svg></div>
+  </div>
+</section>
+<section class="commander fond-creme" id="commander" aria-labelledby="commander-titre">
+  <div class="conteneur">
+    <h2 id="commander-titre" data-anime="lignes">Commander, simplement.</h2>
+    <ol class="commander-liste" data-anime="cascade">
+      <li><strong>Du lundi au vendredi</strong><span>Vos commandes sont prises toute la semaine.</span></li><li><strong>3 à 5 jours ouvrés</strong><span>Le délai de livraison après validation de la commande.</span></li><li><strong>En main propre</strong><span>Dans un rayon de 30 km autour de Pont-du-Château, par l&#39;atelier.</span></li>
+    </ol>
+  </div>
+</section>
+<section class="revendeur fond-creme" id="revendeur" aria-labelledby="revendeur-titre">
+  <div class="conteneur revendeur-grille">
+    <div>
+      <h2 id="revendeur-titre" data-anime="lignes">Devenir revendeur.</h2>
+      <p data-anime>Dites-nous qui vous êtes : Be POP&#39;s revient vers vous sous 48 h avec ses conditions.</p>
+      <p class="revendeur-contact"><a href="tel:+33631711630">06 31 71 16 30</a><br><a href="mailto:contact@bepops.fr">contact@bepops.fr</a></p>
+    </div>
+    <form class="formulaire" data-formulaire action="#" novalidate>
+      <div class="champs-deux">
+        <div class="champ"><label for="pr-societe">Société</label><input id="pr-societe" name="societe" autocomplete="organization" required></div>
+        <div class="champ"><label for="pr-siren">SIREN (facultatif)</label><input id="pr-siren" name="siren" inputmode="numeric" maxlength="11"></div>
+      </div>
+      <div class="champ"><label for="pr-lieu">Votre lieu</label><select id="pr-lieu" name="lieu"><option>Épiceries fines</option><option>Coffee shops</option><option>Boutiques spécialisées</option><option>Hôtels et maisons d&#39;hôtes</option><option>Agences événementielles</option><option>Bureaux</option><option>Autre</option></select></div>
+      <div class="champs-deux">
+        <div class="champ"><label for="pr-nom">Nom et prénom</label><input id="pr-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="pr-tel">Téléphone</label><input id="pr-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="pr-email">E-mail</label><input id="pr-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="pr-message">Votre message</label><textarea id="pr-message" name="message" rows="4"></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. <span>Politique de confidentialité · à compléter</span></p>
+      <button type="submit" class="bouton">Envoyer ma demande</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="carte-fin fond-kraft" id="suivre" aria-labelledby="pro-fin-titre">
+  <div class="conteneur carte-fin-boite">
+    <h2 id="pro-fin-titre" data-anime="mots">Les nouveaux parfums sortent d&#39;abord sur Instagram.</h2>
+    <p><a class="bouton bouton--chocolat" href="https://www.instagram.com/bepops.gourmet/" target="_blank" rel="noopener">Instagram @bepops.gourmet</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-chocolat" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-creme.webp" alt="Be POP&#39;s" width="160" height="149" loading="lazy">
+      <p>Popcorn gourmet artisanal, soufflé à l&#39;air chaud et enrobé à la main à Pont-du-Château.</p>
+    </div>
+    <div>
+      <p><strong>Be POP&#39;s</strong></p>
+      <p>63430 Pont-du-Château<br><a href="tel:+33631711630">06 31 71 16 30</a><br><a href="mailto:contact@bepops.fr">contact@bepops.fr</a><br>Commandes du lundi au vendredi</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels" aria-current="page">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Be POP&#39;s</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/bepops.gourmet/" target="_blank" rel="noopener">Instagram @bepops.gourmet</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : formulaires et sélection simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© Be POP&#39;s</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33631711630">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

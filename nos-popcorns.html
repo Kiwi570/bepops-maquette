@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nos popcorns : neuf parfums, sucrés ou salés · Be POP&#39;s</title>
+<meta name="description" content="Caramel, vanille Bourbon, chocolat, chèvre miel, cheddar paprika : les parfums Be POP&#39;s, leurs ingrédients, leurs allergènes et leurs quatre tailles.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bepops-maquette.vercel.app/nos-popcorns">
+<style>:root{--fond:#FFF3DC;--texte:#1E1410;--voile-fond:#1E1410;--ouverture-fond:#1E1410;--menu-fond:#1E1410}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E1410">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Be POP&#39;s">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Nos popcorns : neuf parfums, sucrés ou salés · Be POP&#39;s">
+<meta property="og:description" content="Caramel, vanille Bourbon, chocolat, chèvre miel, cheddar paprika : les parfums Be POP&#39;s, leurs ingrédients, leurs allergènes et leurs quatre tailles.">
+<meta property="og:url" content="https://bepops-maquette.vercel.app/nos-popcorns">
+<meta property="og:image" content="https://bepops-maquette.vercel.app/assets/partage/nos-popcorns-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La gamme de sachets Be POP&#39;s">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="72"></span><span data-voile-libelle>Nos popcorns</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="298" data-ouverture-objet>
+  <span class="ouverture-grains" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="ouverture-nom">Be POP&#39;s</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Popcorn gourmet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Be POP&#39;s" data-libelle="Accueil">
+      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="40"><span>Be POP&#39;s</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/nos-popcorns" data-libelle="Nos popcorns" aria-current="page">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/nos-popcorns" class="menu-lien" data-libelle="Nos popcorns" aria-current="page">Nos popcorns</a></li><li style="--i:2"><a href="/evenements" class="menu-lien" data-libelle="Événements">Événements</a></li><li style="--i:3"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:4"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33631711630">Appeler 06 31 71 16 30</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="catalogue-tete fond-creme" id="debut" aria-labelledby="np-titre">
+  <div class="conteneur catalogue-tete-texte">
+    <h1 id="np-titre" data-titre-ouverture><span class="ligne"><span>Neuf parfums,</span></span> <span class="ligne"><span class="caramel">quatre tailles.</span></span></h1>
+    <div>
+      <p class="catalogue-intro">Sucrés, salés, ou un peu des deux : chaque popcorn Be POP&#39;s est soufflé à l&#39;air chaud puis enrobé à la main, en petites quantités.</p>
+      <p class="catalogue-actions"><a class="bouton" href="#catalogue" data-action-principale data-sans-transition>Composer ma sélection</a><span data-info-cle>Prix affichés : de 4,00 € à 4,50 €</span></p>
+    </div>
+  </div>
+  <div class="bandeau-rang">
+    <figure class="media bandeau-rang-media" data-prioritaire data-iris-centre data-effet="rang-qui-glisse" style="--cadrage:50% 50%;aspect-ratio:2 / 1">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gamme-rang-mobile-640.webp 640w, /assets/images/gamme-rang-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/gamme-rang-1280.webp" srcset="/assets/images/gamme-rang-640.webp 640w, /assets/images/gamme-rang-1280.webp 1280w, /assets/images/gamme-rang-1920.webp 1920w" sizes="100vw" alt="Sachets kraft Be POP&#39;s alignés du plus petit au plus grand" width="1280" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="catalogue fond-creme" id="catalogue" aria-labelledby="catalogue-titre">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 id="catalogue-titre" data-anime="lignes">Choisissez, on prépare.</h2>
+      <div>
+        <p data-anime>Ajoutez vos parfums et vos tailles : la sélection part en demande de commande, Be POP&#39;s vous répond avec le prix exact et la date de livraison.</p>
+        <div class="filtres" role="group" aria-label="Filtrer les parfums" data-filtres="catalogue">
+          <button type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+          <button type="button" data-filtre="sucre" aria-pressed="false">Sucrés</button>
+          <button type="button" data-filtre="sale" aria-pressed="false">Salés</button>
+          <button type="button" data-filtre="nouveau" aria-pressed="false">Nouveautés</button>
+        </div>
+      </div>
+    </div>
+    <ul class="fiches">
+      <li class="fiche" id="caramel-original" data-famille="sucre" data-nouveau="non" data-parfum="caramel-original" data-nom="Caramel L&#39;Original">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-caramel-original-800.webp" srcset="/assets/images/parfum-caramel-original-480.webp 480w, /assets/images/parfum-caramel-original-640.webp 640w, /assets/images/parfum-caramel-original-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Caramel L&#39;Original" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="fiche-corps">
+          <h3>Caramel L&#39;Original</h3>
+          <p class="fiche-prix" data-prix>4,00 €</p>
+          <p class="fiche-court">Enrobé d&#39;un caramel doux, sans colorant, conservateur ni arôme artificiel.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Maïs sans OGM (origine France), sucre, sirop de glucose, beurre, bicarbonate alimentaire (agent levant), lécithine de soja.</p>
+            <p><strong>Allergènes :</strong> Lait, soja.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-caramel-original" value="S"><span>S</span></label><label><input type="radio" name="taille-caramel-original" value="M" checked><span>M</span></label><label><input type="radio" name="taille-caramel-original" value="L"><span>L</span></label><label><input type="radio" name="taille-caramel-original" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="caramel-original" aria-label="Ajouter à ma sélection : Caramel L&#39;Original">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="caramel-beurre-sale" data-famille="sucre" data-nouveau="non" data-parfum="caramel-beurre-sale" data-nom="Caramel beurre salé">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-caramel-beurre-sale-800.webp" srcset="/assets/images/parfum-caramel-beurre-sale-480.webp 480w, /assets/images/parfum-caramel-beurre-sale-640.webp 640w, /assets/images/parfum-caramel-beurre-sale-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Caramel beurre salé" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge">Votre préféré</span>
+        </div>
+        <div class="fiche-corps">
+          <h3>Caramel beurre salé</h3>
+          <p class="fiche-prix" data-prix>4,00 €</p>
+          <p class="fiche-court">Un caramel au beurre salé onctueux, relevé d&#39;une pointe de fleur de sel.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Sucre, maïs sans OGM (origine France), sirop de glucose, beurre, fleur de sel, bicarbonate alimentaire (agent levant).</p>
+            <p><strong>Allergènes :</strong> Lait.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-caramel-beurre-sale" value="S"><span>S</span></label><label><input type="radio" name="taille-caramel-beurre-sale" value="M" checked><span>M</span></label><label><input type="radio" name="taille-caramel-beurre-sale" value="L"><span>L</span></label><label><input type="radio" name="taille-caramel-beurre-sale" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="caramel-beurre-sale" aria-label="Ajouter à ma sélection : Caramel beurre salé">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="vanille-bourbon" data-famille="sucre" data-nouveau="non" data-parfum="vanille-bourbon" data-nom="Vanille Bourbon">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-vanille-bourbon-800.webp" srcset="/assets/images/parfum-vanille-bourbon-480.webp 480w, /assets/images/parfum-vanille-bourbon-640.webp 640w, /assets/images/parfum-vanille-bourbon-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Vanille Bourbon" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="fiche-corps">
+          <h3>Vanille Bourbon</h3>
+          <p class="fiche-prix" data-prix>4,00 €</p>
+          <p class="fiche-court">Croustillant, délicatement sucré, parfumé à la vanille Bourbon.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Sucre, maïs, sirop de glucose, beurre (lait), extrait et gousse de vanille Bourbon (3 %), bicarbonate alimentaire, huile de soja, lécithine de soja.</p>
+            <p><strong>Allergènes :</strong> Lait, soja. Traces éventuelles de fruits à coque, d&#39;arachides et de gluten.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-vanille-bourbon" value="S"><span>S</span></label><label><input type="radio" name="taille-vanille-bourbon" value="M" checked><span>M</span></label><label><input type="radio" name="taille-vanille-bourbon" value="L"><span>L</span></label><label><input type="radio" name="taille-vanille-bourbon" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="vanille-bourbon" aria-label="Ajouter à ma sélection : Vanille Bourbon">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="chocolat-lait" data-famille="sucre" data-nouveau="non" data-parfum="chocolat-lait" data-nom="Chocolat au lait">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-chocolat-lait-800.webp" srcset="/assets/images/parfum-chocolat-lait-480.webp 480w, /assets/images/parfum-chocolat-lait-640.webp 640w, /assets/images/parfum-chocolat-lait-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Chocolat au lait" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="fiche-corps">
+          <h3>Chocolat au lait</h3>
+          <p class="fiche-prix" data-prix>4,50 €</p>
+          <p class="fiche-court">Caramel enrobé du chocolat au lait de la chocolaterie Mathieu Arthaud, à Cournon-d&#39;Auvergne.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Sucre, maïs, chocolat au lait (15 %) (fèves de cacao, sucre, beurre de cacao, émulsifiants : lécithines, vanille), sirop de glucose, beurre (lait), bicarbonate alimentaire, huile de soja, lécithine de soja.</p>
+            <p><strong>Allergènes :</strong> Lait, soja.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-chocolat-lait" value="S"><span>S</span></label><label><input type="radio" name="taille-chocolat-lait" value="M" checked><span>M</span></label><label><input type="radio" name="taille-chocolat-lait" value="L"><span>L</span></label><label><input type="radio" name="taille-chocolat-lait" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="chocolat-lait" aria-label="Ajouter à ma sélection : Chocolat au lait">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="chocolat-noir" data-famille="sucre" data-nouveau="non" data-parfum="chocolat-noir" data-nom="Chocolat noir fleur de sel">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-chocolat-noir-800.webp" srcset="/assets/images/parfum-chocolat-noir-480.webp 480w, /assets/images/parfum-chocolat-noir-640.webp 640w, /assets/images/parfum-chocolat-noir-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Chocolat noir fleur de sel" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="fiche-corps">
+          <h3>Chocolat noir fleur de sel</h3>
+          <p class="fiche-prix" data-prix>4,50 €</p>
+          <p class="fiche-court">Caramel beurre salé enrobé de chocolat noir, avec une pointe de fleur de sel de Guérande.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Sucre, maïs, chocolat noir (15 %) (fèves de cacao, sucre, beurre de cacao, émulsifiants : lécithines, vanille), sirop de glucose, beurre (lait), fleur de sel de Guérande (0,5 %), bicarbonate alimentaire, huile de soja, lécithine de soja.</p>
+            <p><strong>Allergènes :</strong> Lait, soja. Traces éventuelles de fruits à coque, d&#39;arachides et de gluten.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-chocolat-noir" value="S"><span>S</span></label><label><input type="radio" name="taille-chocolat-noir" value="M" checked><span>M</span></label><label><input type="radio" name="taille-chocolat-noir" value="L"><span>L</span></label><label><input type="radio" name="taille-chocolat-noir" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="chocolat-noir" aria-label="Ajouter à ma sélection : Chocolat noir fleur de sel">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="chevre-miel" data-famille="sale" data-nouveau="oui" data-parfum="chevre-miel" data-nom="Chèvre Miel">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-chevre-miel-800.webp" srcset="/assets/images/parfum-chevre-miel-480.webp 480w, /assets/images/parfum-chevre-miel-640.webp 640w, /assets/images/parfum-chevre-miel-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Chèvre Miel" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge">Nouveauté</span>
+        </div>
+        <div class="fiche-corps">
+          <h3>Chèvre Miel</h3>
+          <p class="fiche-prix" data-prix>4,00 €</p>
+          <p class="fiche-court">Chèvre d&#39;Olby et miel de Moissat, pour l&#39;apéritif, avec un Champagne ou un Crémant.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Maïs sans OGM (origine France), sucre, sirop de glucose, miel de Moissat (63), chèvre d&#39;Olby (63), beurre, arôme de chèvre, bicarbonate alimentaire (agent levant), lécithine de soja.</p>
+            <p><strong>Allergènes :</strong> Lait, soja.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-chevre-miel" value="S"><span>S</span></label><label><input type="radio" name="taille-chevre-miel" value="M" checked><span>M</span></label><label><input type="radio" name="taille-chevre-miel" value="L"><span>L</span></label><label><input type="radio" name="taille-chevre-miel" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="chevre-miel" aria-label="Ajouter à ma sélection : Chèvre Miel">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="cheddar" data-famille="sale" data-nouveau="oui" data-parfum="cheddar" data-nom="Cheddar Paprika &amp; Piment de Cayenne">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-cheddar-800.webp" srcset="/assets/images/parfum-cheddar-480.webp 480w, /assets/images/parfum-cheddar-640.webp 640w, /assets/images/parfum-cheddar-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Cheddar Paprika &amp; Piment de Cayenne" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge">Nouveauté</span>
+        </div>
+        <div class="fiche-corps">
+          <h3>Cheddar Paprika &amp; Piment de Cayenne</h3>
+          <p class="fiche-prix" data-prix>4,00 €</p>
+          <p class="fiche-court">Cheddar fondu, paprika fumé et une chaleur de piment de Cayenne bien dosée.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> Maïs sans OGM cultivé en France, huile de coco, cheddar en poudre (lait, sel, ferments lactiques, présure), paprika, piment de Cayenne (d&#39;après la fiche du site, à confirmer).</p>
+            <p><strong>Allergènes :</strong> Lait.</p>
+          </details>
+          <fieldset class="fiche-tailles"><legend>Taille du sachet</legend>
+                <label><input type="radio" name="taille-cheddar" value="S"><span>S</span></label><label><input type="radio" name="taille-cheddar" value="M" checked><span>M</span></label><label><input type="radio" name="taille-cheddar" value="L"><span>L</span></label><label><input type="radio" name="taille-cheddar" value="XL"><span>XL</span></label>
+              </fieldset>
+              <button type="button" class="bouton fiche-ajouter" data-ajouter="cheddar" aria-label="Ajouter à ma sélection : Cheddar Paprika &amp; Piment de Cayenne">Ajouter</button>
+        </div>
+      </li><li class="fiche" id="curry" data-famille="sale" data-nouveau="non" data-parfum="curry" data-nom="Curry">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-curry-800.webp" srcset="/assets/images/parfum-curry-480.webp 480w, /assets/images/parfum-curry-640.webp 640w, /assets/images/parfum-curry-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Curry" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge badge--avenir">À venir</span>
+        </div>
+        <div class="fiche-corps">
+          <h3>Curry</h3>
+          <p class="fiche-prix" data-prix>4,00 €</p>
+          <p class="fiche-court">Un mélange d&#39;épices douces et chaudes, pour l&#39;apéritif.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> La liste sera publiée à la sortie du parfum.</p>
+            <p><strong>Allergènes :</strong> Informations sur les allergènes disponibles sur demande.</p>
+          </details>
+          <p class="fiche-avenir"><a href="/contact?[object Object]" class="bouton bouton--contour" data-libelle="Contact">Me prévenir à la sortie</a></p>
+        </div>
+      </li><li class="fiche" id="bleu" data-famille="sale" data-nouveau="non" data-parfum="bleu" data-nom="Bleu d&#39;Auvergne">
+        <div class="fiche-visuel">
+          <figure class="media fiche-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/parfum-bleu-800.webp" srcset="/assets/images/parfum-bleu-480.webp 480w, /assets/images/parfum-bleu-640.webp 640w, /assets/images/parfum-bleu-800.webp 800w" sizes="(max-width: 760px) 40vw, 220px" alt="Sachet Be POP&#39;s Bleu d&#39;Auvergne" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="badge badge--avenir">À venir</span>
+        </div>
+        <div class="fiche-corps">
+          <h3>Bleu d&#39;Auvergne</h3>
+          <p class="fiche-prix" data-prix>4,50 €</p>
+          <p class="fiche-court">Le goût puissant et crémeux du Bleu d&#39;Auvergne.</p>
+          <details class="fiche-details">
+            <summary>Ingrédients et allergènes</summary>
+            <p><strong>Ingrédients :</strong> La liste sera publiée à la sortie du parfum.</p>
+            <p><strong>Allergènes :</strong> Informations sur les allergènes disponibles sur demande.</p>
+          </details>
+          <p class="fiche-avenir"><a href="/contact?[object Object]" class="bouton bouton--contour" data-libelle="Contact">Me prévenir à la sortie</a></p>
+        </div>
+      </li>
+    </ul>
+    <p class="catalogue-note">Tailles : S ≈ 0,5 L, M ≈ 1 L, L ≈ 2,5 L, XL ≈ 5 L. Le prix affiché est celui de la fiche ; le prix de chaque taille est confirmé avec la commande.</p>
+  </div>
+</section>
+<section class="bientot fond-kraft" id="livraison" aria-labelledby="bientot-titre">
+  <div class="conteneur bientot-grille">
+    <h2 id="bientot-titre" data-anime="lignes">Aujourd&#39;hui en main propre, bientôt partout en France.</h2>
+    <ul class="bientot-liste" data-anime="cascade">
+      <li><strong>30 km</strong><span>Livraison en main propre autour de Pont-du-Château.</span></li><li><strong>3 à 5 jours ouvrés</strong><span>Après validation de la commande.</span></li><li><strong>Bientôt</strong><span>La vente en ligne aux particuliers et la livraison dans toute la France.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="bande-fin fond-chocolat" id="suite" aria-labelledby="np-fin-titre">
+  <div class="conteneur bande-fin-grille">
+    <h2 id="np-fin-titre" data-anime="mots">Un événement en vue ? Le popcorn s&#39;invite à la fête.</h2>
+    <p><a href="/evenements" class="bouton bouton--dore" data-libelle="Événements">Voir les formules événements</a></p>
+  </div>
+</section>
+<button type="button" class="selection-bouton" data-selection-bouton aria-controls="selection" aria-expanded="false" hidden>
+  <span>Ma sélection</span><span class="selection-compte" data-selection-compte>0</span>
+</button>
+<aside id="selection" class="selection fond-creme" data-selection data-recouvrement data-retirer="Retirer" data-ajoute="ajouté à votre sélection" role="dialog" aria-modal="true" aria-labelledby="selection-titre" hidden>
+  <div class="selection-tete"><h2 id="selection-titre">Ma sélection</h2><button type="button" class="selection-fermer" data-selection-fermer>Fermer</button></div>
+  <p class="selection-vide" data-selection-vide>Votre sélection est vide : ajoutez un parfum depuis le catalogue.</p>
+  <ul class="selection-liste" data-selection-liste></ul>
+  <p class="selection-note">Rien n&#39;est payé ici : la sélection part en demande, et Be POP&#39;s vous répond avec le prix et la date.</p>
+  <a class="bouton selection-envoyer" href="/contact#demande" data-selection-envoyer data-libelle="Contact">Envoyer ma demande</a>
+</aside>
+</main>
+<footer class="pied fond-chocolat" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-creme.webp" alt="Be POP&#39;s" width="160" height="149" loading="lazy">
+      <p>Popcorn gourmet artisanal, soufflé à l&#39;air chaud et enrobé à la main à Pont-du-Château.</p>
+    </div>
+    <div>
+      <p><strong>Be POP&#39;s</strong></p>
+      <p>63430 Pont-du-Château<br><a href="tel:+33631711630">06 31 71 16 30</a><br><a href="mailto:contact@bepops.fr">contact@bepops.fr</a><br>Commandes du lundi au vendredi</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/nos-popcorns" data-libelle="Nos popcorns" aria-current="page">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Be POP&#39;s</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/bepops.gourmet/" target="_blank" rel="noopener">Instagram @bepops.gourmet</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : formulaires et sélection simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© Be POP&#39;s</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33631711630">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

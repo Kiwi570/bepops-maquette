@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Événements : bar à popcorn, paquets personnalisés · Be POP&#39;s</title>
+<meta name="description" content="Mariages, baptêmes, anniversaires, séminaires, boutiques éphémères, cadeaux d&#39;entreprise : bar à popcorn, petits paquets et vrac, sur devis sous 48 h.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bepops-maquette.vercel.app/evenements">
+<style>:root{--fond:#FFF3DC;--texte:#1E1410;--voile-fond:#1E1410;--ouverture-fond:#1E1410;--menu-fond:#1E1410}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Bricolage Grotesque';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Bricolage secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Karla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E1410">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Be POP&#39;s">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Événements : bar à popcorn, paquets personnalisés · Be POP&#39;s">
+<meta property="og:description" content="Mariages, baptêmes, anniversaires, séminaires, boutiques éphémères, cadeaux d&#39;entreprise : bar à popcorn, petits paquets et vrac, sur devis sous 48 h.">
+<meta property="og:url" content="https://bepops-maquette.vercel.app/evenements">
+<meta property="og:image" content="https://bepops-maquette.vercel.app/assets/partage/evenements-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Table de réception au soleil couchant">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-hexa"><img src="/assets/images/logo-rond-creme.webp" alt="" width="90" height="72"></span><span data-voile-libelle>Événements</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-creme.webp" alt="" width="320" height="298" data-ouverture-objet>
+  <span class="ouverture-grains" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="ouverture-nom">Be POP&#39;s</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Popcorn gourmet</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Be POP&#39;s" data-libelle="Accueil">
+      <img src="/assets/images/logo-rond-chocolat.webp" alt="" width="50" height="40"><span>Be POP&#39;s</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements" aria-current="page">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/nos-popcorns" class="menu-lien" data-libelle="Nos popcorns">Nos popcorns</a></li><li style="--i:2"><a href="/evenements" class="menu-lien" data-libelle="Événements" aria-current="page">Événements</a></li><li style="--i:3"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:4"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33631711630">Appeler 06 31 71 16 30</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ev-tete fond-creme" id="debut" aria-labelledby="ev-titre">
+  <div class="ev-tete-texte">
+    <p class="surtitre">Mariages, baptêmes, anniversaires, séminaires</p>
+    <h1 id="ev-titre" data-titre-ouverture><span class="ligne"><span>Le popcorn</span></span> <span class="ligne"><span>de vos invités.</span></span></h1>
+    <p class="ev-intro">Un bar à popcorn où chacun se sert, de petits paquets pour repartir avec, ou du vrac pour les buffets : Be POP&#39;s prépare tout, sur devis.</p>
+    <p class="ev-actions"><a class="bouton" href="#devis" data-action-principale data-sans-transition>Demander un devis</a><span data-info-cle>Réponse sous 48 h, devis sur mesure</span></p>
+  </div>
+  <figure class="media ev-tete-media" data-grok data-prioritaire data-fx="parallaxe" data-iris-centre style="--cadrage:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/evenements-ouverture-mobile-640.webp 640w, /assets/images/grok/evenements-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 52vw">
+    <img src="/assets/images/grok/evenements-ouverture-1280.webp" srcset="/assets/images/grok/evenements-ouverture-640.webp 640w, /assets/images/grok/evenements-ouverture-1280.webp 1280w, /assets/images/grok/evenements-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 52vw" alt="Longue table de réception au soleil couchant, guirlande lumineuse" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="occasions fond-creme" id="occasions" aria-labelledby="occasions-titre">
+  <div class="conteneur occasions-grille">
+    <div>
+      <h2 id="occasions-titre" data-anime="lignes">Pour toutes les fêtes, et pour le bureau aussi.</h2>
+      <ul class="occasions-liste" data-anime="cascade">
+        <li>Mariages</li><li>Baptêmes</li><li>Anniversaires</li><li>Séminaires</li><li>Boutiques éphémères</li><li>Cadeaux d&#39;entreprise</li>
+      </ul>
+    </div>
+    <figure class="media occasions-media" data-grok data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/seminaire-1168.webp" srcset="/assets/images/grok/seminaire-480.webp 480w, /assets/images/grok/seminaire-640.webp 640w, /assets/images/grok/seminaire-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Pause café d&#39;un séminaire, tasses et carafe" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="formules fond-kraft" id="formules" aria-labelledby="formules-titre">
+  <div class="conteneur">
+    <h2 id="formules-titre" data-anime="lignes">Trois façons de servir.</h2>
+    <ul class="formules-grille" data-dessins>
+      <li class="formule">
+        <div class="formule-dessin" data-visuel data-effet="bocaux-qui-se-remplissent"><svg viewBox="0 0 240 180" aria-hidden="true" class="dessin"><rect x="18" y="128" width="204" height="14" rx="4" class="d-bois"/><rect x="34" y="142" width="10" height="34" class="d-bois"/><rect x="196" y="142" width="10" height="34" class="d-bois"/>
+  <g transform="translate(44 40)"><rect x="0" y="12" width="44" height="76" rx="10" class="d-verre"/><rect x="3" y="15" width="38" height="70" rx="8" class="d-plein" style="--d:0s"/><rect x="-2" y="2" width="48" height="12" rx="4" class="d-couvercle"/></g><g transform="translate(100 40)"><rect x="0" y="12" width="44" height="76" rx="10" class="d-verre"/><rect x="3" y="15" width="38" height="70" rx="8" class="d-plein" style="--d:0.15s"/><rect x="-2" y="2" width="48" height="12" rx="4" class="d-couvercle"/></g><g transform="translate(156 40)"><rect x="0" y="12" width="44" height="76" rx="10" class="d-verre"/><rect x="3" y="15" width="38" height="70" rx="8" class="d-plein" style="--d:0.3s"/><rect x="-2" y="2" width="48" height="12" rx="4" class="d-couvercle"/></g></svg></div>
+        <h3>Bar à popcorn</h3>
+        <p>Des bocaux, des pelles, et vos invités se servent : le classique des mariages.</p>
+      </li><li class="formule">
+        <div class="formule-dessin" data-visuel data-effet="bocaux-qui-se-remplissent"><svg viewBox="0 0 240 180" aria-hidden="true" class="dessin"><g transform="translate(26 60)"><g class="d-saute" style="--d:0s"><path d="M6 14 L52 14 L56 104 L2 104 Z" class="d-kraft"/><rect x="2" y="44" width="54" height="22" class="d-bande"/><path d="M29 40 l12 7 v14 l-12 7 l-12 -7 v-14 z" class="d-fenetre"/><rect x="34" y="78" width="26" height="16" rx="3" class="d-etiquette"/></g></g><g transform="translate(92 46)"><g class="d-saute" style="--d:0.12s"><path d="M6 14 L52 14 L56 104 L2 104 Z" class="d-kraft"/><rect x="2" y="44" width="54" height="22" class="d-bande"/><path d="M29 40 l12 7 v14 l-12 7 l-12 -7 v-14 z" class="d-fenetre"/><rect x="34" y="78" width="26" height="16" rx="3" class="d-etiquette"/></g></g><g transform="translate(158 60)"><g class="d-saute" style="--d:0.24s"><path d="M6 14 L52 14 L56 104 L2 104 Z" class="d-kraft"/><rect x="2" y="44" width="54" height="22" class="d-bande"/><path d="M29 40 l12 7 v14 l-12 7 l-12 -7 v-14 z" class="d-fenetre"/><rect x="34" y="78" width="26" height="16" rx="3" class="d-etiquette"/></g></g></svg></div>
+        <h3>Petits paquets</h3>
+        <p>Un sachet par invité, personnalisé ou non, à poser sur la table ou à offrir au départ.</p>
+      </li><li class="formule">
+        <div class="formule-dessin" data-visuel data-effet="bocaux-qui-se-remplissent"><svg viewBox="0 0 240 180" aria-hidden="true" class="dessin"><g class="d-saute"><path d="M70 24 L170 24 L184 166 L56 166 Z" class="d-kraft"/><rect x="58" y="72" width="124" height="38" class="d-bande"/><path d="M120 64 l22 13 v26 l-22 13 l-22 -13 v-26 z" class="d-fenetre"/></g><circle cx="92" cy="22" r="9" class="d-flocon"/><circle cx="106" cy="16" r="9" class="d-flocon"/><circle cx="120" cy="22" r="9" class="d-flocon"/><circle cx="134" cy="16" r="9" class="d-flocon"/><circle cx="148" cy="22" r="9" class="d-flocon"/></svg></div>
+        <h3>Vrac</h3>
+        <p>De grands conditionnements pour les buffets, les pauses de séminaire et les boutiques éphémères.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="etapes fond-creme" id="etapes" aria-labelledby="etapes-titre">
+  <div class="conteneur">
+    <h2 id="etapes-titre" data-anime="lignes">Comment ça se passe.</h2>
+    <ol class="etapes-liste" data-fil>
+      <li><span class="etape-num">1</span><span class="etape-fil" aria-hidden="true" data-effet="fil-des-etapes"></span><h3>Votre demande</h3><p>Le formulaire ci-dessous ou un appel : l&#39;occasion, la date, le nombre d&#39;invités, vos parfums.</p></li><li><span class="etape-num">2</span><span class="etape-fil" aria-hidden="true" data-effet="fil-des-etapes"></span><h3>Le devis sous 48 h</h3><p>Be POP&#39;s revient vers vous avec un devis sur mesure.</p></li><li><span class="etape-num">3</span><span class="etape-fil" aria-hidden="true" data-effet="fil-des-etapes"></span><h3>La livraison en main propre</h3><p>Au moins 48 h à l&#39;avance, créneau convenu ensemble. Jusqu&#39;à 50 km pour les commandes de plus de 200 €.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="devis fond-creme" id="devis" aria-labelledby="devis-titre">
+  <div class="conteneur devis-grille">
+    <div class="devis-apercu">
+      <h2 id="devis-titre" data-anime="lignes">Votre devis, en deux minutes.</h2>
+      <p>Plus vous en dites, plus le devis est juste. Tapez un prénom ou un nom pour voir l&#39;étiquette.</p>
+      <div class="etiquette-scene fond-chocolat" data-visuel>
+        <div class="etiquette-sachet" aria-hidden="true"><span class="etiquette-fenetre"></span></div>
+        <p class="etiquette" data-effet="etiquette-personnalisee"><span class="etiquette-texte" data-etiquette-texte>Léa &amp; Tom · 14 juin</span></p>
+        <p class="etiquette-note">Aperçu illustratif : la personnalisation exacte se décide avec Be POP&#39;s.</p>
+      </div>
+    </div>
+    <form class="formulaire" data-formulaire action="#" novalidate>
+      <div class="champs-deux">
+        <div class="champ"><label for="ev-occasion">Occasion</label><select id="ev-occasion" name="occasion"><option>Mariages</option><option>Baptêmes</option><option>Anniversaires</option><option>Séminaires</option><option>Boutiques éphémères</option><option>Cadeaux d&#39;entreprise</option></select></div>
+        <div class="champ"><label for="ev-date">Date de l&#39;événement</label><input id="ev-date" name="date" type="date"></div>
+        <div class="champ"><label for="ev-invites">Nombre d&#39;invités</label><input id="ev-invites" name="invites" type="number" min="1" inputmode="numeric"></div>
+        <div class="champ"><label for="ev-format">Format</label><select id="ev-format" name="format"><option>Bar à popcorn</option><option>Petits paquets</option><option>Vrac</option><option>Je ne sais pas encore : conseillez-moi</option></select></div>
+      </div>
+      <fieldset class="champ parfums-choix"><legend>Parfums souhaités</legend>
+        <label><input type="checkbox" name="parfums" value="Caramel L&#39;Original"><span>Caramel L&#39;Original</span></label><label><input type="checkbox" name="parfums" value="Caramel beurre salé"><span>Caramel beurre salé</span></label><label><input type="checkbox" name="parfums" value="Vanille Bourbon"><span>Vanille Bourbon</span></label><label><input type="checkbox" name="parfums" value="Chocolat au lait"><span>Chocolat au lait</span></label><label><input type="checkbox" name="parfums" value="Chocolat noir fleur de sel"><span>Chocolat noir fleur de sel</span></label><label><input type="checkbox" name="parfums" value="Chèvre Miel"><span>Chèvre Miel</span></label><label><input type="checkbox" name="parfums" value="Cheddar Paprika &amp; Piment de Cayenne"><span>Cheddar Paprika &amp; Piment de Cayenne</span></label>
+      </fieldset>
+      <div class="champ"><label for="ev-etiquette">Texte de l&#39;étiquette (facultatif)</label><input id="ev-etiquette" name="etiquette" maxlength="32" data-etiquette-champ autocomplete="off"></div>
+      <div class="champs-deux">
+        <div class="champ"><label for="ev-nom">Nom et prénom</label><input id="ev-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="ev-tel">Téléphone</label><input id="ev-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="ev-email">E-mail</label><input id="ev-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="ev-message">Votre message</label><textarea id="ev-message" name="message" rows="4"></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre et à préparer le devis. <span>Politique de confidentialité · à compléter</span></p>
+      <button type="submit" class="bouton">Envoyer ma demande de devis</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="bande-fin fond-chocolat" id="question" aria-labelledby="ev-fin-titre">
+  <div class="conteneur bande-fin-grille">
+    <h2 id="ev-fin-titre" data-anime="mots">Une question avant de vous lancer ?</h2>
+    <p class="bande-fin-actions"><a class="bouton bouton--dore" href="tel:+33631711630">Appeler 06 31 71 16 30</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-chocolat" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-creme.webp" alt="Be POP&#39;s" width="160" height="149" loading="lazy">
+      <p>Popcorn gourmet artisanal, soufflé à l&#39;air chaud et enrobé à la main à Pont-du-Château.</p>
+    </div>
+    <div>
+      <p><strong>Be POP&#39;s</strong></p>
+      <p>63430 Pont-du-Château<br><a href="tel:+33631711630">06 31 71 16 30</a><br><a href="mailto:contact@bepops.fr">contact@bepops.fr</a><br>Commandes du lundi au vendredi</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/nos-popcorns" data-libelle="Nos popcorns">Nos popcorns</a></li><li><a href="/evenements" data-libelle="Événements" aria-current="page">Événements</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Be POP&#39;s</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/bepops.gourmet/" target="_blank" rel="noopener">Instagram @bepops.gourmet</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : formulaires et sélection simulés, rien n&#39;est envoyé.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© Be POP&#39;s</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33631711630">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

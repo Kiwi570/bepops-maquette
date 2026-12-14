@@ -1,0 +1,19 @@
+… mesures
+  17/273
+  44/273
+  76/273
+  100/273
+  127/273
+  155/273
+  175/273
+  203/273
+  232/273
+  254/273
+  fait en 323 s
+… mesures:balayage
+  fait en 56 s
+… ecran
+  fait en 17 s
+
+Échecs : 0 · À regarder : 10 · Non lancé : 0
+Rapport : /home/claude/bepops-maquette/_audit/rapport/rapport.md (passe 20261214-220153-complet-partiel)

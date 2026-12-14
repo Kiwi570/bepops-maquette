@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.bepops.fr",
+  "pagesTypes": ["/", "/nos-popcorns", "/evenements"],
+  "effets": ["pop", "cartes-qui-poppent", "jauge-contenances", "circuit-court", "confettis-popcorn", "zone-30km"],
+  "lieuxReels": ["Pont-du-Château", "Auvergne", "Puy-de-Dôme", "Olby", "Moissat", "Canada", "Clermont-Ferrand", "Cournon-d'Auvergne", "Guérande"],
+  "momentGestes": ["[data-pop-bouton]", "[data-pop-bouton]", "[data-pop-bouton]"]
+}

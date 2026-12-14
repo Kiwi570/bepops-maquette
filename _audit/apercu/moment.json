@@ -1,0 +1,62 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 2,
+  "main": 9,
+  "arret": 2,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Air chaud Maintenez",
+    "Air chaud Maintenez",
+    "Air chaud Maintenez"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 10,
+  "main": 59,
+  "arret": 8,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Air chaud Maintenez",
+    "Air chaud Maintenez",
+    "Air chaud Maintenez"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 10,
+  "main": 60,
+  "arret": 12,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Air chaud Maintenez",
+    "Air chaud Maintenez",
+    "Air chaud Maintenez"
+   ]
+  }
+ }
+]

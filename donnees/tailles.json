@@ -1,0 +1,26 @@
+[
+ {
+  "lettre": "S",
+  "volume": "≈ 0,5 L",
+  "part": 0.1,
+  "usage": "Pour découvrir, ou à offrir aux convives"
+ },
+ {
+  "lettre": "M",
+  "volume": "≈ 1 L",
+  "part": 0.2,
+  "usage": "En solo, ou en en-cas"
+ },
+ {
+  "lettre": "L",
+  "volume": "≈ 2,5 L",
+  "part": 0.5,
+  "usage": "En duo, ou pour un gros gourmand"
+ },
+ {
+  "lettre": "XL",
+  "volume": "≈ 5 L",
+  "part": 1,
+  "usage": "À partager en famille ou entre amis"
+ }
+]

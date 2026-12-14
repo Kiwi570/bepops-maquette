@@ -1,0 +1,15 @@
+{
+  "nom": "Be POP's",
+  "adresse": "https://bepops-maquette.vercel.app",
+  "siteActuel": "www.bepops.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "nos-popcorns", "evenements", "professionnels", "notre-histoire", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "demande" },
+  "couleurs": { "fond": "#FFF3DC", "texte": "#1E1410", "voile": "#1E1410", "ouverture": "#1E1410", "menu": "#1E1410", "theme": "#1E1410" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "06 31 71 16 30", "telephoneLien": "+33631711630", "email": "contact@bepops.fr", "adresse": "63430 Pont-du-Château", "instagram": "https://www.instagram.com/bepops.gourmet/" },
+  "polices": ["/assets/fonts/bricolage-grotesque.woff2", "/assets/fonts/karla.woff2"],
+  "imagePartage": "gamme-1280.webp",
+  "curseur": false
+}

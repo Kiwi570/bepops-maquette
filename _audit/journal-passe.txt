@@ -1,0 +1,15 @@
+… fichiers
+  fait en 0 s
+… parcours:intro
+  fait en 40 s
+… parcours:menu
+  fait en 5 s
+… parcours:liens
+  fait en 139 s
+… parcours:hauteur
+  fait en 34 s
+… parcours:projet
+  fait en 0 s
+
+Échecs : 0 · À regarder : 5 · Non lancé : 0
+Rapport : /home/claude/bepops-maquette/_audit/rapport/rapport.md (passe 20261214-215815-standard-partiel)
